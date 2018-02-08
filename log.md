@@ -15,3 +15,14 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Thoughts:** Now that I have the API working I'll start writing about the LoggingMiddleware class to explain "Logging generic information about every request".
 
 **Link(s) to work:** [Sample .NET Core Web API for my blog post about Error handling](https://github.com/jebarsoba/netcore-api-logmanagement)
+
+### Day 2: Monday February 5, 2018
+**Today's progress:** Writing resumed (right now writing about the sample API I coded).
+
+**Thoughts:** Introducing another change in the rules... I'll only tweet when I have something relevant to share (not every day).
+
+### Day 3: Tuesday February 6, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 4: Thursday February 8, 2018
+**Today's progress:** Writing the blog post...
