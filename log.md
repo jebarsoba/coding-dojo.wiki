@@ -26,3 +26,9 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ### Day 4: Thursday February 8, 2018
 **Today's progress:** Writing the blog post...
+
+### Day 5: Friday February 9, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 6: Wednesday February 14, 2018
+**Today's progress:** Finished writing about the LoggingMiddleware. Moving on to “Catching all exceptions and logging relevant information about them”.
