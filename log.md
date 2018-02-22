@@ -38,3 +38,12 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ### Day 8: Friday February 16, 2018
 **Today's progress:** Coding the exception handling middleware...
+
+### Day 9: Monday February 19, 2018
+**Today's progress:** Finished coding the exception handling middleware and started writing about it.
+
+### Day 10: Wednesday February 21, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 11: Thursday February 22, 2018
+**Today's progress:** Writing the blog post...
