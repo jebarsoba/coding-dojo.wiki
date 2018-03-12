@@ -47,3 +47,23 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ### Day 11: Thursday February 22, 2018
 **Today's progress:** Writing the blog post...
+
+**Thoughts:** In the last couple of days I started using the Pomodoro technique and trying to do 2 pomodoros a day when possible.
+
+### Day 12: Monday February 26, 2018
+**Today's progress:** Finished writing about the sample API. Next time I'll start writing about Sumo Logic.
+
+### Day 13: Wednesday February 28, 2018
+**Today's progress:** Started writing about Sumo Logic.
+
+### Day 14: Monday March 5, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 15: Wednesday March 7, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 16: Thursday March 8, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 17: Monday March 12, 2018
+**Today's progress:** Writing the blog post...
