@@ -4,7 +4,7 @@
 **Today's progress:**
 Forked/cloned the 100D repo and resumed my work on the blog post about Error handling. For that I cloned the example I coded some months ago and started working on the local development environment setup with Visual Studio.
 
-**Thoughts:** I might adapt the rules a bit. One hour every day isn't something I can commit to... So I'll work at least some time every day, not strictly one hour, and only the days I find the space to do it. My high level goals are the following:
+**Thoughts:** I might adapt the rules a bit. One hour every day isn't something I can commit to... So I'll work at least some time every day, not strictly one hour, and only the days I find the space to do it. My high-level goals are the following:
 1. Resume and finish my blog post about Error handling
 2. [Resume and finish a Node.JS website I started building some time ago](https://github.com/jebarsoba/jab-paintings-website)
 3. Start working on an Arduino based Activity board
@@ -67,3 +67,33 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ### Day 17: Monday March 12, 2018
 **Today's progress:** Writing the blog post...
+
+### Day 18: Wednesday March 14, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 19: Thursday March 15, 2018
+**Today's progress:** Writing the blog post...
+
+### Day 20: Friday March 23, 2018
+**Today's progress:** Writing the blog post...
+
+**Thoughts:** Resumed the writing after a week.
+
+### Day 21: Monday March 26, 2018
+**Today's progress:** Writing the blog post...
+
+**Thoughts:** Have a first draft already, and got the confirmation that I'll be giving a talk in less than a month.
+
+### Day 22: Tuesday March 27, 2018
+**Today's progress:** Started working on the presentation.
+
+**Thoughts:** I'll prioritize the presentation over the article for now.
+
+## Day 23: Wednesday March 28, 2018
+## Days 24-27: Tuesday April 3 - Friday April 6, 2018
+## Days 28-32: Monday April 9 - Friday April 13
+## Days 33-37: Monday April 16 - Friday April 20
+## Days 38-42: Monday April 23 - Friday April 27
+**Days' progress:** Blog post and presentation, done. Coding the samples, writing and publishing the post, and preparing and giving the presentation.
+
+**Thoughts:** First goal, check. From day 0 to 42, 43 days in total (and 89 calendar days).
