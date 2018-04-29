@@ -97,3 +97,5 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Days' progress:** Blog post and presentation, done. Coding the samples, writing and publishing the post, and preparing and giving the presentation.
 
 **Thoughts:** First goal, check. From day 0 to 42, 43 days in total (and 89 calendar days).
+
+**Link(s) to work:** [An error handling strategy to reduce money loss](https://jebarsoba.github.io/2018/04/20/error-handling.html)
