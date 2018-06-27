@@ -99,3 +99,22 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Thoughts:** First goal, check. From day 0 to 42, 43 days in total (and 89 calendar days).
 
 **Link(s) to work:** [An error handling strategy to reduce money loss](https://jebarsoba.github.io/2018/04/20/error-handling.html)
+
+## Day 43: Wednesday May 2, 2018
+**Days' progress:** Started the Udemy course "Introduction to Data Structures & Algorithms in Java" (I'll use C# instead). Already created a VS Code solution in my existing Leetcode GitHub repo.
+
+**Link(s) to work:** [My DS&A practice GitHub repo](https://github.com/jebarsoba/ds-and-a-practice)
+
+## Day 44: Thursday May 3, 2018
+**Days' progress:** Coded the GCD algorithm.
+
+## Day 45: Tuesday June 19, 2018
+**Days' progress:** Reviewed the Big O notation lessons.
+
+**Thoughts:** Resumed the challenge after one month and a half.
+
+## Day 46: Tuesday June 26, 2018
+**Days' progress:** Started working on implementing the bubble sort algorithm in C#.
+
+## Day 47: Tuesday June 27, 2018
+**Days' progress:** Bubble sort implemented.
