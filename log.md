@@ -116,5 +116,26 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 ## Day 46: Tuesday June 26, 2018
 **Days' progress:** Started working on implementing the bubble sort algorithm in C#.
 
-## Day 47: Tuesday June 27, 2018
+## Day 47: Wednesday June 27, 2018
 **Days' progress:** Bubble sort implemented.
+
+## Day 48: Thursday June 28, 2018
+**Days' progress:** Reviewed the "Comparison of running times" lecture.
+
+## Day 49: Friday June 29, 2018
+**Days' progress:** Working on the quiz about Big O.
+
+## Day 50: Tuesday July 3, 2018
+**Days' progress:** Selection sort implemented.
+
+## Day 51: Thursday July 5, 2018
+**Days' progress:** Working on the insertion sort algorithm.
+
+## Day 52: Friday July 6, 2018
+**Days' progress:** Insertion sort implemented.
+
+## Day 53: Wednesday July 11, 2018
+**Days' progress:** Working on the binary search algorithm.
+
+## Day 53: Friday July 13, 2018
+**Days' progress:** Binary search implemented.
