@@ -137,5 +137,19 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 ## Day 53: Wednesday July 11, 2018
 **Days' progress:** Working on the binary search algorithm.
 
-## Day 53: Friday July 13, 2018
+## Day 54: Friday July 13, 2018
 **Days' progress:** Binary search implemented.
+
+## Day 55: Friday August 10, 2018
+**Days' progress:** Working on the insertion in an ordered array algorithm.
+
+**Thoughts:** Resumed the challenge after almost one month.
+
+## Day 56: Wednesday August 15, 2018
+**Days' progress:** Continued working on the insertion in an ordered array algorithm.
+
+## Day 57: Thursday August 16, 2018
+**Days' progress:** Insertion in an ordered array algorithm implemented.
+
+## Day 58: Friday August 17, 2018
+**Days' progress:** Working on the Deletion in an ordered array algorithm.
