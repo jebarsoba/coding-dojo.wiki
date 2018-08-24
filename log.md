@@ -153,3 +153,11 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 58: Friday August 17, 2018
 **Days' progress:** Working on the Deletion in an ordered array algorithm.
+
+## Day 59: Tuesday August 21, 2018
+**Days' progress:** Deletion in an ordered array algorithm implemented.
+
+## Day 60: Thursday August 23, 2018
+**Days' progress:** Working on sorting any type of object.
+
+**Thoughts:** Instead of pushing commits any random day, I'll start pushing to GitHub only on Fridays, including all commits of the week. As 100D work is all about training (and only for myself), it's ok to push once per week (for every repo containing sth related to 100D).
