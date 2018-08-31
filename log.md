@@ -101,63 +101,73 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Link(s) to work:** [An error handling strategy to reduce money loss](https://jebarsoba.github.io/2018/04/20/error-handling.html)
 
 ## Day 43: Wednesday May 2, 2018
-**Days' progress:** Started the Udemy course "Introduction to Data Structures & Algorithms in Java" (I'll use C# instead). Already created a VS Code solution in my existing Leetcode GitHub repo.
+**Today's progress:** Started the Udemy course "Introduction to Data Structures & Algorithms in Java" (I'll use C# instead). Already created a VS Code solution in my existing Leetcode GitHub repo.
 
 **Link(s) to work:** [My DS&A practice GitHub repo](https://github.com/jebarsoba/ds-and-a-practice)
 
 ## Day 44: Thursday May 3, 2018
-**Days' progress:** Coded the GCD algorithm.
+**Today's progress:** Coded the GCD algorithm.
 
 ## Day 45: Tuesday June 19, 2018
-**Days' progress:** Reviewed the Big O notation lessons.
+**Today's progress:** Reviewed the Big O notation lessons.
 
 **Thoughts:** Resumed the challenge after one month and a half.
 
 ## Day 46: Tuesday June 26, 2018
-**Days' progress:** Started working on implementing the bubble sort algorithm in C#.
+**Today's progress:** Started working on implementing the bubble sort algorithm in C#.
 
 ## Day 47: Wednesday June 27, 2018
-**Days' progress:** Bubble sort implemented.
+**Today's progress:** Bubble sort implemented.
 
 ## Day 48: Thursday June 28, 2018
-**Days' progress:** Reviewed the "Comparison of running times" lecture.
+**Today's progress:** Reviewed the "Comparison of running times" lecture.
 
 ## Day 49: Friday June 29, 2018
-**Days' progress:** Working on the quiz about Big O.
+**Today's progress:** Working on the quiz about Big O.
 
 ## Day 50: Tuesday July 3, 2018
-**Days' progress:** Selection sort implemented.
+**Today's progress:** Selection sort implemented.
 
 ## Day 51: Thursday July 5, 2018
-**Days' progress:** Working on the insertion sort algorithm.
+**Today's progress:** Working on the insertion sort algorithm.
 
 ## Day 52: Friday July 6, 2018
-**Days' progress:** Insertion sort implemented.
+**Today's progress:** Insertion sort implemented.
 
 ## Day 53: Wednesday July 11, 2018
-**Days' progress:** Working on the binary search algorithm.
+**Today's progress:** Working on the binary search algorithm.
 
 ## Day 54: Friday July 13, 2018
-**Days' progress:** Binary search implemented.
+**Today's progress:** Binary search implemented.
 
 ## Day 55: Friday August 10, 2018
-**Days' progress:** Working on the insertion in an ordered array algorithm.
+**Today's progress:** Working on the insertion in an ordered array algorithm.
 
 **Thoughts:** Resumed the challenge after almost one month.
 
 ## Day 56: Wednesday August 15, 2018
-**Days' progress:** Continued working on the insertion in an ordered array algorithm.
+**Today's progress:** Continued working on the insertion in an ordered array algorithm.
 
 ## Day 57: Thursday August 16, 2018
-**Days' progress:** Insertion in an ordered array algorithm implemented.
+**Today's progress:** Insertion in an ordered array algorithm implemented.
 
 ## Day 58: Friday August 17, 2018
-**Days' progress:** Working on the Deletion in an ordered array algorithm.
+**Today's progress:** Working on the Deletion in an ordered array algorithm.
 
 ## Day 59: Tuesday August 21, 2018
-**Days' progress:** Deletion in an ordered array algorithm implemented.
+**Today's progress:** Deletion in an ordered array algorithm implemented.
 
 ## Day 60: Thursday August 23, 2018
-**Days' progress:** Working on sorting any type of object.
+**Today's progress:** Working on sorting any type of object.
 
 **Thoughts:** Instead of pushing commits any random day, I'll start pushing to GitHub only on Fridays, including all commits of the week. As 100D work is all about training (and only for myself), it's ok to push once per week (for every repo containing sth related to 100D).
+
+## Day 61: Monday August 27, 2018
+**Today's progress:** Practicing C# Generics. BTW, I started the Udemy course "C# Advanced Topics: Prepare for Technical Interviews", to complement the other one I'm taking ("Introduction to Data Structures & Algorithms in Java").
+
+## Day 62: Wednesday August 29, 2018
+## Day 63: Thursday August 30, 2018
+**Days' progress:** Continued practicing C# Generics.
+
+## Day 64: Friday August 31, 2018
+**Today's progress:** Insertion sort using generics refactoring done.
