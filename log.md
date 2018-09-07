@@ -152,7 +152,7 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Today's progress:** Insertion in an ordered array algorithm implemented.
 
 ## Day 58: Friday August 17, 2018
-**Today's progress:** Working on the Deletion in an ordered array algorithm.
+**Today's progress:** Working on the deletion in an ordered array algorithm.
 
 ## Day 59: Tuesday August 21, 2018
 **Today's progress:** Deletion in an ordered array algorithm implemented.
@@ -171,3 +171,15 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 64: Friday August 31, 2018
 **Today's progress:** Insertion sort using generics refactoring done.
+
+## Day 65: Monday September 3, 2018
+**Today's progress:** Working on the char duplicates check algorithm (Section 3 - Lecture 28 - Assignment 2).
+
+## Day 66: Tuesday September 4, 2018
+**Today's progress:** Practicing the insertion sort algorithm (Section 3 - Lecture 28 - Assignment 1).
+
+## Day 67: Thursday September 6, 2018
+**Today's progress:** Continued practicing the insertion sort algorithm (Section 3 - Lecture 28 - Assignment 1).
+
+## Day 68: Friday September 7, 2018
+**Today's progress:** Continued practicing the insertion sort algorithm (Section 3 - Lecture 28 - Assignment 1).
