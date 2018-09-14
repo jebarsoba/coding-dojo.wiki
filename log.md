@@ -183,3 +183,12 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 68: Friday September 7, 2018
 **Today's progress:** Continued practicing the insertion sort algorithm (Section 3 - Lecture 28 - Assignment 1).
+
+## Day 69: Wednesday September 12, 2018
+**Today's progress:** Insertion sort algorithm -while variant- implemented (Section 3 - Lecture 28 - Assignment 1).
+
+## Day 70: Thursday September 13, 2018
+**Today's progress:** Anagram checker algorithm implemented (Section 3 - Lecture 28 - Assignment 3).
+
+## Day 71: Friday September 14, 2018
+**Today's progress:** Refactored the anagram checker algorithm.
