@@ -170,7 +170,7 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Days' progress:** Continued practicing C# Generics.
 
 ## Day 64: Friday August 31, 2018
-**Today's progress:** Insertion sort using generics refactoring done.
+**Today's progress:** Insertion sort using Generics refactoring done.
 
 ## Day 65: Monday September 3, 2018
 **Today's progress:** Working on the char duplicates check algorithm (Section 3 - Lecture 28 - Assignment 2).
@@ -192,3 +192,15 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 71: Friday September 14, 2018
 **Today's progress:** Refactored the anagram checker algorithm.
+
+## Day 72: Monday September 17, 2018
+**Today's progress:** Insertion at the start of a linked list algorithm implemented.
+
+## Day 73: Tuesday September 18, 2018
+**Today's progress:** Length of linked list + Deleting the head node algorithms implemented.
+
+## Day 74: Thursday September 20, 2018
+**Today's progress:** Search on linked list algorithm implemented.
+
+## Day 75: Friday September 21, 2018
+**Today's progress:** Resumed my practice on Generics.
