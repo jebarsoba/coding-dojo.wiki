@@ -204,3 +204,15 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 75: Friday September 21, 2018
 **Today's progress:** Resumed my practice on Generics.
+
+## Day 76: Monday September 24, 2018
+**Today's progress:** C# Generics course section + Using Generics to parameterize the linked list done.
+
+## Day 77: Tuesday September 25, 2018
+**Today's progress:** Insertion at the start and end of a doubly ended list algorithms done.
+
+## Day 78: Wednesday September 26, 2018
+**Today's progress:** Insertion in a sorted linked list algorithm implemented.
+
+## Day 79: Thursday September 27, 2018
+**Today's progress:** Insertion at the start of a doubly linked list algorithm implemented.
