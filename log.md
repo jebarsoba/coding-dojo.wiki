@@ -216,3 +216,9 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 79: Thursday September 27, 2018
 **Today's progress:** Insertion at the start of a doubly linked list algorithm implemented.
+
+## Day 80: Monday October 1, 2018
+## Day 81: Tuesday October 2, 2018
+## Day 82: Wednesday October 3, 2018
+## Day 83: Thursday October 4, 2018
+**Days' progress:** Working on the insertion sort for a doubly linked list algorithm.
