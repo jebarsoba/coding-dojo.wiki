@@ -209,7 +209,7 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Today's progress:** C# Generics course section + Using Generics to parameterize the linked list done.
 
 ## Day 77: Tuesday September 25, 2018
-**Today's progress:** Insertion at the start and end of a doubly ended list algorithms done.
+**Today's progress:** Insertion at the start and end of a doubly ended list algorithms implemented.
 
 ## Day 78: Wednesday September 26, 2018
 **Today's progress:** Insertion in a sorted linked list algorithm implemented.
@@ -221,4 +221,17 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 ## Day 81: Tuesday October 2, 2018
 ## Day 82: Wednesday October 3, 2018
 ## Day 83: Thursday October 4, 2018
-**Days' progress:** Working on the insertion sort for a doubly linked list algorithm.
+## Day 84: Saturday October 6, 2018
+## Day 85: Monday October 8, 2018
+**Days' progress:** Insertion sort for a doubly linked list algorithm implemented.
+
+## Day 86: Tuesday October 9, 2018
+**Today's progress:** Working on an algorithm to append the last N items of a linked list to its beginning (Section 4 - Lecture 40 - Assignment 1).
+
+## Day 87: Thursday October 11, 2018
+**Today's progress:**  
+1. Algorithm to append the last N items of a linked list to its beginning (Section 4 - Lecture 40 - Assignment 1)
+2. Algorithm to reverse a linked list implemented (Section 4 - Lecture 40 - Assignment 2)
+
+## Day 88: Friday October 12, 2018
+**Today's progress:** Algorithm to find the Kth element in a singly linked list in one pass implemented (Section 4 - Lecture 40 - Assignment 3).
