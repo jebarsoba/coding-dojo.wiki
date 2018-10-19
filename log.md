@@ -235,3 +235,12 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 88: Friday October 12, 2018
 **Today's progress:** Algorithm to find the Kth element in a singly linked list in one pass implemented (Section 4 - Lecture 40 - Assignment 3).
+
+## Day 89: Tuesday October 16, 2018
+**Today's progress:** Working on an algorithm to remove the duplicates in an unsorted linked list (Section 4 - Lecture 40 - Assignment 4). Approach using a dictionary done (additional memory).
+
+## Day 90: Wednesday October 17, 2018
+**Today's progress:** Algorithm to remove the duplicates in an unsorted linked list implemented (Section 4 - Lecture 40 - Assignment 4). Two different approaches done: with and without using additional memory.
+
+## Day 91: Friday October 19, 2018
+**Today's progress:** Algorithm to delete a node from somewhere in the middle of a singly linked list, given that you have access only to this node, and of course the subsequent nodes, implemented (Section 4 - Lecture 40 - Assignment 5).
