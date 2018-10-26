@@ -244,3 +244,15 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 
 ## Day 91: Friday October 19, 2018
 **Today's progress:** Algorithm to delete a node from somewhere in the middle of a singly linked list, given that you have access only to this node, and of course the subsequent nodes, implemented (Section 4 - Lecture 40 - Assignment 5).
+
+## Day 92: Monday October 22, 2018
+**Today's progress:** Algorithm to identify if a linked list is circular implemented (Section 4 - Lecture 40 - Assignment 6). Section 4 "Linked Lists" completed. Moving to the other course to work on "Delegates".
+
+## Day 93: Tuesday October 23, 2018
+**Today's progress:** Started with the C# Delegates course section.
+
+## Day 94: Thursday October 25, 2018
+**Today's progress:** C# Delegates course section done.
+
+## Day 95: Friday October 26, 2018
+**Today's progress:** Working on stacks using an array as the underlying data structure.
