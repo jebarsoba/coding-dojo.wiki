@@ -255,4 +255,19 @@ Forked/cloned the 100D repo and resumed my work on the blog post about Error han
 **Today's progress:** C# Delegates course section done.
 
 ## Day 95: Friday October 26, 2018
-**Today's progress:** Working on stacks using an array as the underlying data structure.
+**Today's progress:** Stack using an array as the underlying data structure implemented.
+
+## Day 96: Monday October 29, 2018
+**Today's progress:** Queue using an array as the underlying data structure implemented.
+
+## Day 97: Tuesday October 30, 2018
+**Today's progress:** Double ended queue using an array as the underlying data structure implemented.
+
+## Day 98: Wednesday October 31, 2018
+**Today's progress:** Stack using a linked list as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 1).
+
+## Day 99: Thursday November 1, 2018
+**Today's progress:** Two stacks using a single array as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 2).
+
+## Day 100: Friday November 2, 2018
+**Today's progress:** Queue using a linked list as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 3).
