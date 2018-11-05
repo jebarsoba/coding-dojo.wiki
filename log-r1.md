@@ -1,8 +1,7 @@
-# 100 days of code - Log
+# 100 days of code - Log - Round 1 (from 2018/01/29 to 2018/11/02)
 
 ### Day 0: Monday January 29, 2018
-**Today's progress:**
-Forked/cloned the 100D repo and resumed my work on the blog post about Error handling. For that I cloned the example I coded some months ago and started working on the local development environment setup with Visual Studio.
+**Today's progress:** Forked/cloned the 100D repo and resumed my work on the blog post about Error handling. For that I cloned the example I coded some months ago and started working on the local development environment setup with Visual Studio.
 
 **Thoughts:** I might adapt the rules a bit. One hour every day isn't something I can commit to... So I'll work at least some time every day, not strictly one hour, and only the days I find the space to do it. My high-level goals are the following:
 1. Resume and finish my blog post about Error handling
