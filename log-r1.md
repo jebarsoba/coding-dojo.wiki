@@ -267,6 +267,3 @@
 
 ## Day 99: Thursday November 1, 2018
 **Today's progress:** Two stacks using a single array as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 2).
-
-## Day 100: Friday November 2, 2018
-**Today's progress:** Queue using a linked list as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 3).
