@@ -11,3 +11,13 @@
 
 ### Day 5: Friday November 9, 2018
 **Today's progress:** Section 5 "Stacks and Queues" completed. Moving to the other course to work on "Lambda Expressions".
+
+### Day 6: Monday November 12, 2018
+**Today's progress:** C# Lambda expressions course section done.
+
+### Day 7: Wednesday November 14, 2018
+**Today's progress:** Factorial algorithm implemented, two versions, using head and tail recursion.
+
+### Day 8: Thursday November 15, 2018
+### Day 9: Friday November 16, 2018
+**Today's progress:** Working on the Tower of Hanoi puzzle.
