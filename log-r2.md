@@ -20,4 +20,12 @@
 
 ### Day 8: Thursday November 15, 2018
 ### Day 9: Friday November 16, 2018
-**Today's progress:** Working on the Tower of Hanoi puzzle.
+### Day 10: Tuesday November 20, 2018
+**Days' progress:** Working on the Tower of Hanoi puzzle (in C#).
+
+### Day 11: Wednesday November 21, 2018
+### Day 12: Thursday November 22, 2018
+**Days' progress:** Working on the Tower of Hanoi puzzle, but switched from C# to JavaScript (will focus on JS for a while).
+
+### Day 13: Friday November 23, 2018
+**Today's progress:** Practicing Node async, callbacks + promises + async/await approaches.
