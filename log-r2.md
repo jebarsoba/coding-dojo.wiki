@@ -29,3 +29,16 @@
 
 ### Day 13: Friday November 23, 2018
 **Today's progress:** Practicing Node async, callbacks + promises + async/await approaches.
+
+### Day 14: Monday December 3, 2018
+### Day 15: Tuesday December 4, 2018
+**Days' progress:** Practicing different approaches to implement private attributes (Symbol vs closures).
+
+### Day 16: Wednesday December 5, 2018
+**Today's progress:** Practicing closures.
+
+### Day 17: Thursday December 6, 2018
+**Today's progress:** Practicing setTimeout and delete.
+
+### Day 18: Friday December 7, 2018
+**Today's progress:** Practicing delete.
