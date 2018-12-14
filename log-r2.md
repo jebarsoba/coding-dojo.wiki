@@ -42,3 +42,15 @@
 
 ### Day 18: Friday December 7, 2018
 **Today's progress:** Practicing delete.
+
+### Day 19: Monday December 10, 2018
+**Today's progress:** Reviewing setTimeout 0 example.
+
+### Day 20: Wednesday December 12, 2018
+**Today's progress:** Practicing call and apply methods.
+
+### Day 21: Thursday December 13, 2018
+**Today's progress:** Practicing promises.
+
+### Day 22: Friday December 14, 2018
+**Today's progress:** Practicing Sinon stubs + promises chaining.
