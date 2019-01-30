@@ -54,3 +54,29 @@
 
 ### Day 22: Friday December 14, 2018
 **Today's progress:** Practicing Sinon stubs + promises chaining.
+
+### Day 23: Monday December 17, 2018
+**Today's progress:** Practicing use of the this keyword.
+
+### Day 24: Wednesday December 19, 2018
+### Day 25: Friday December 21, 2018
+**Days' progress:** Practicing Promise.all.
+
+### Day 26: Wednesday January 2, 2019
+**Today's progress:** JS practice: Functional programming + Spread operator.
+
+### Day 27: Thursday January 3, 2019
+**Today's progress:** Wrapping up JS interview questions.
+
+### Day 28: Friday January 4, 2019
+### Day 29: Monday January 7, 2019
+### Day 30: Tuesday January 8, 2019
+### Day 31: Wednesday January 9, 2019
+### Day 32: Thursday January 10, 2019
+### Day 33: Saturday January 12, 2019
+**Days' progress:** Tower of Hanoi algorithm done, iterative approach.
+
+### Day 34: Monday January 14, 2019
+### Day 35: Monday January 28, 2019
+### Day 36: Wednesday January 30, 2019
+**Days' progress:** Tower of Hanoi algorithm done, recursive approach.
