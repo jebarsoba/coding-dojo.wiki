@@ -80,3 +80,12 @@
 ### Day 35: Monday January 28, 2019
 ### Day 36: Wednesday January 30, 2019
 **Days' progress:** Tower of Hanoi algorithm done, recursive approach.
+
+### Day 35: Tuesday February 19, 2019
+**Today's progress:** Joined Sovanta yesterday. Learning Docker from guide "Get started with Docker", Parts 1, 2 and 3 (https://docs.docker.com/get-started/). Created a Docker image using an official Python runtime as the parent image, executed it and uploaded it to Docker's public registry. Then I created a service with Compose and ran it in 5 instances.
+
+### Day 36: Wednesday February 20, 2019
+**Today's progress:** Ran MongoDB in a container, and ran another one as the client. Then I ran MongoDB as a service with Compose, connected through Robo 3T, created a collection and inserted an item.
+
+### Day 37: Thursday February 21, 2019
+**Today's progress:** Learning Kubernetes from tutorial "Learn Kubernetes Basics", Module 1 (https://kubernetes.io/docs/tutorials/kubernetes-basics). Created a k8s cluster using Minikube, and used minikube and kubectl CLIs to explore it.
