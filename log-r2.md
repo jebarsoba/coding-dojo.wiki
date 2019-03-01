@@ -89,3 +89,12 @@
 
 ### Day 37: Thursday February 21, 2019
 **Today's progress:** Learning Kubernetes from tutorial "Learn Kubernetes Basics", Module 1 (https://kubernetes.io/docs/tutorials/kubernetes-basics). Created a k8s cluster using Minikube, and used minikube and kubectl CLIs to explore it.
+
+### Day 38: Monday February 25, 2019
+**Today's progress:** Kubernetes tutorial, Module 2. Created a deployment and deployed a Node.js Docker container.
+
+### Day 39: Tuesday February 26, 2019
+**Today's progress:** Kubernetes tutorial, Module 3. Played with the basic CLI commands against a single pod (kubctl get, describe, logs and exec).
+
+### Day 40: Friday March 1, 2019
+**Today's progress:** Kubernetes tutorial, Module 4. Created a service of a singe pod running a Node app, and played with CLI commands against that service (describe, get pods -l and delete service).
