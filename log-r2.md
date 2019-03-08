@@ -98,3 +98,9 @@
 
 ### Day 40: Friday March 1, 2019
 **Today's progress:** Kubernetes tutorial, Module 4. Created a service of a singe pod running a Node app, and played with CLI commands against that service (describe, get pods -l and delete service).
+
+### Day 41: Thursday March 7, 2019
+**Today's progress:** Kubernetes tutorial, Module 5. Scaled up a service from 1 to 4 pods with the *scale* CLI command, checked the number of pods with *get pods* and tested the load balancing with curl. Also, started working on setting up a microservices based application we have at work in my local k8s cluster.
+
+### Day 42: Friday March 8, 2019
+**Today's progress:** Resumed data structures and algorithm practice, working on merge sort.
