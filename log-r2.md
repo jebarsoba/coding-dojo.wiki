@@ -104,3 +104,24 @@
 
 ### Day 42: Friday March 8, 2019
 **Today's progress:** Resumed data structures and algorithm practice, working on merge sort.
+
+### Day 43: Monday March 18, 2019
+**Today's progress:** Merge sort, merge step done.
+
+### Day 44: Wednesday March 20, 2019
+**Today's progress:** Continued working on the local setup for a microservices based app we have at work. Installed minikube in my new laptop, and configured its VM to access our Docker private registry.
+
+### Day 45: Friday, March 22, 2019
+**Today's progress:** Continued working on the local k8s setup, got app's base pods up and running.
+
+### Day 46: Monday, March 25, 2019
+**Today's progress:** Merge sort, divide and conquer, simplest example possible.
+
+### Day 47: Monday, April 1, 2019
+**Today's progress:** Continued working on merge sort.
+
+### Day 48: Thursday, April 4, 2019
+**Today's progress:** Started the Hello Minikube tutorial, using my local Minikube installation instead of Katacoda. Build a new Docker image, pushed it to Docker Hub, and then created a Kubernetes deployment based on that image.
+
+### Day 49: Friday, April 5, 2019
+**Today's progress:** Worked on the merge sort pseudocode.
