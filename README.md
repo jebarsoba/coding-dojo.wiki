@@ -5,3 +5,14 @@ My progress:
 * [Round 2](log-r2.md)
 
 For more info about the #100DaysOfCode movement, check the [the official site](http://100daysofcode.com/).
+
+## Training
+
+Skill | Resource | Status | Start | End
+--- | --- | --- | --- | ---
+Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | In progress | 2018-05-02
+Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
+DevOps | Kubernetes Deployments, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/ | Completed | 2019-04-16 | 2019-04-26
+DevOps | Hello Minikube, https://kubernetes.io/docs/tutorials/hello-minikube/ | Completed | 2019-04-04 | 2019-04-12
+DevOps | Learn Kubernetes Basics (Module 1 to 5), https://kubernetes.io/docs/tutorials/kubernetes-basics | Completed | 2019-02-21 | 2019-03-07
+DevOps | Get started with Docker (Parts 1, 2 and 3), https://docs.docker.com/get-started/ | Completed | 2019-02-19 | 2019-02-21

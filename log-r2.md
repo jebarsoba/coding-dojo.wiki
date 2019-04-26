@@ -124,4 +124,23 @@
 **Today's progress:** Started the Hello Minikube tutorial, using my local Minikube installation instead of Katacoda. Build a new Docker image, pushed it to Docker Hub, and then created a Kubernetes deployment based on that image.
 
 ### Day 49: Friday, April 5, 2019
-**Today's progress:** Worked on the merge sort pseudocode.
+### Day 50: Monday, April 8, 2019
+### Day 51: Tuesday, April 9, 2019
+**Days' progress:** Worked on the merge sort pseudocode.
+
+### Day 52: Thursday, April 11, 2019
+**Today's progress:** Resumed the Hello Minikube tutorial, exposed the pod and browse it using minikube service. Applied the same concepts but with the microservices based app we have at work.
+
+### Day 53: Friday, April 12, 2019
+**Today's progress:** Completed the Hello Minikube tutorial.
+
+### Day 54: Tuesday, April 16, 2019
+**Today's progress:** Started the Kubernetes Deployments tutorial (Concepts section, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
+
+### Day 55: Tuesday, April 23, 2019
+### Day 56: Wednesday, April 24, 2019
+**Days' progress:** Resumed merge sort. The algorithm is not completely finished yet but is already working for several examples.
+
+### Day 57: Thursday, April 25, 2019
+### Day 58: Friday, April 26, 2019
+**Days' progress:** Finished with the essentials of the Kubernetes Deployments tutorial. Created my first yaml, "applied" it to my local cluster, and then also edited the deployment to trigger a new rollout.
