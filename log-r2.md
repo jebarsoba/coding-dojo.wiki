@@ -144,3 +144,7 @@
 ### Day 57: Thursday, April 25, 2019
 ### Day 58: Friday, April 26, 2019
 **Days' progress:** Finished with the essentials of the Kubernetes Deployments tutorial. Created my first yaml, "applied" it to my local cluster, and then also edited the deployment to trigger a new rollout.
+
+### Day 59: Tuesday, April 30, 2019
+### Day 60: Thursday, May 3, 2019
+**Days' progress:** Resumed merge sort, porting from JavaScript to C#.
