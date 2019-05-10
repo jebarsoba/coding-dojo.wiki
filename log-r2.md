@@ -147,4 +147,9 @@
 
 ### Day 59: Tuesday, April 30, 2019
 ### Day 60: Thursday, May 3, 2019
-**Days' progress:** Resumed merge sort, porting from JavaScript to C#.
+### Day 61: Tuesday, May 7, 2019
+### Day 62: Wednesday, May 8, 2019
+**Days' progress:** Merge sort done in C# (left JavaScript, and used the Java implementation from the course as a reference).
+
+### Day 63: Friday, May 10, 2019
+**Today's progress:** Started the course "Kyma – A Flexible Way to Connect and Extend Applications (openSAP)", and completed until unit 5.
