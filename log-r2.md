@@ -153,3 +153,13 @@
 
 ### Day 63: Friday, May 10, 2019
 **Today's progress:** Started the course "Kyma – A Flexible Way to Connect and Extend Applications (openSAP)", and completed until unit 5.
+
+### Day 64: Tueday, May 14, 2019
+**Today's progress:** Working on merge sort, refactored C# solution.
+
+### Day 64: Wednesday, May 15, 2019
+**Today's progress:** Merge sort, JavaScript implementation done.
+
+### Day 65: Thursday, May 16, 2019
+### Day 66: Friday, May 17, 2019
+**Days' progress:** Completed the Kyma course, final quiz 30/30 points achieved.
