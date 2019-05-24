@@ -10,9 +10,10 @@ For more info about the #100DaysOfCode movement, check the [the official site](h
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | In progress | 2018-05-02
+Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | __In progress__ | 2018-05-02
+DevOps | Kubernetes Services, https://kubernetes.io/docs/concepts/services-networking/service/ | __In progress__ | 2019-05-23 | 
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
-Chatbots | How To Build Your First Chatbot With SAP Conversational AI, https://cai.tools.sap/blog/build-your-first-bot-with-sap-conversational-ai/ | In progress | 2019-05-16 | 
+Chatbots | How To Build Your First Chatbot With SAP Conversational AI, https://cai.tools.sap/blog/build-your-first-bot-with-sap-conversational-ai/ | Completed | 2019-05-16 | 2019-05-21
 DevOps | Kyma – A Flexible Way to Connect and Extend Applications (openSAP) | Completed | 2019-05-10 | 2019-05-17
 DevOps | Kubernetes Deployments, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/ | Completed | 2019-04-16 | 2019-04-26
 DevOps | Hello Minikube, https://kubernetes.io/docs/tutorials/hello-minikube/ | Completed | 2019-04-04 | 2019-04-12

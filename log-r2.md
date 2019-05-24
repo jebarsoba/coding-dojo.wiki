@@ -81,85 +81,95 @@
 ### Day 36: Wednesday January 30, 2019
 **Days' progress:** Tower of Hanoi algorithm done, recursive approach.
 
-### Day 35: Tuesday February 19, 2019
+### Day 37: Tuesday February 19, 2019
 **Today's progress:** Joined Sovanta yesterday. Learning Docker from guide "Get started with Docker", Parts 1, 2 and 3 (https://docs.docker.com/get-started/). Created a Docker image using an official Python runtime as the parent image, executed it and uploaded it to Docker's public registry. Then I created a service with Compose and ran it in 5 instances.
 
-### Day 36: Wednesday February 20, 2019
+### Day 38: Wednesday February 20, 2019
 **Today's progress:** Ran MongoDB in a container, and ran another one as the client. Then I ran MongoDB as a service with Compose, connected through Robo 3T, created a collection and inserted an item.
 
-### Day 37: Thursday February 21, 2019
+### Day 39: Thursday February 21, 2019
 **Today's progress:** Learning Kubernetes from tutorial "Learn Kubernetes Basics", Module 1 (https://kubernetes.io/docs/tutorials/kubernetes-basics). Created a k8s cluster using Minikube, and used minikube and kubectl CLIs to explore it.
 
-### Day 38: Monday February 25, 2019
+### Day 40: Monday February 25, 2019
 **Today's progress:** Kubernetes tutorial, Module 2. Created a deployment and deployed a Node.js Docker container.
 
-### Day 39: Tuesday February 26, 2019
+### Day 41: Tuesday February 26, 2019
 **Today's progress:** Kubernetes tutorial, Module 3. Played with the basic CLI commands against a single pod (kubctl get, describe, logs and exec).
 
-### Day 40: Friday March 1, 2019
+### Day 42: Friday March 1, 2019
 **Today's progress:** Kubernetes tutorial, Module 4. Created a service of a singe pod running a Node app, and played with CLI commands against that service (describe, get pods -l and delete service).
 
-### Day 41: Thursday March 7, 2019
+### Day 43: Thursday March 7, 2019
 **Today's progress:** Kubernetes tutorial, Module 5. Scaled up a service from 1 to 4 pods with the *scale* CLI command, checked the number of pods with *get pods* and tested the load balancing with curl. Also, started working on setting up a microservices based application we have at work in my local k8s cluster.
 
-### Day 42: Friday March 8, 2019
+### Day 44: Friday March 8, 2019
 **Today's progress:** Resumed data structures and algorithm practice, working on merge sort.
 
-### Day 43: Monday March 18, 2019
+### Day 45: Monday March 18, 2019
 **Today's progress:** Merge sort, merge step done.
 
-### Day 44: Wednesday March 20, 2019
+### Day 46: Wednesday March 20, 2019
 **Today's progress:** Continued working on the local setup for a microservices based app we have at work. Installed minikube in my new laptop, and configured its VM to access our Docker private registry.
 
-### Day 45: Friday, March 22, 2019
+### Day 47: Friday, March 22, 2019
 **Today's progress:** Continued working on the local k8s setup, got app's base pods up and running.
 
-### Day 46: Monday, March 25, 2019
+### Day 48: Monday, March 25, 2019
 **Today's progress:** Merge sort, divide and conquer, simplest example possible.
 
-### Day 47: Monday, April 1, 2019
+### Day 49: Monday, April 1, 2019
 **Today's progress:** Continued working on merge sort.
 
-### Day 48: Thursday, April 4, 2019
+### Day 50: Thursday, April 4, 2019
 **Today's progress:** Started the Hello Minikube tutorial, using my local Minikube installation instead of Katacoda. Build a new Docker image, pushed it to Docker Hub, and then created a Kubernetes deployment based on that image.
 
-### Day 49: Friday, April 5, 2019
-### Day 50: Monday, April 8, 2019
-### Day 51: Tuesday, April 9, 2019
+### Day 51: Friday, April 5, 2019
+### Day 52: Monday, April 8, 2019
+### Day 53: Tuesday, April 9, 2019
 **Days' progress:** Worked on the merge sort pseudocode.
 
-### Day 52: Thursday, April 11, 2019
+### Day 54: Thursday, April 11, 2019
 **Today's progress:** Resumed the Hello Minikube tutorial, exposed the pod and browse it using minikube service. Applied the same concepts but with the microservices based app we have at work.
 
-### Day 53: Friday, April 12, 2019
+### Day 55: Friday, April 12, 2019
 **Today's progress:** Completed the Hello Minikube tutorial.
 
-### Day 54: Tuesday, April 16, 2019
+### Day 56: Tuesday, April 16, 2019
 **Today's progress:** Started the Kubernetes Deployments tutorial (Concepts section, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
 
-### Day 55: Tuesday, April 23, 2019
-### Day 56: Wednesday, April 24, 2019
+### Day 57: Tuesday, April 23, 2019
+### Day 58: Wednesday, April 24, 2019
 **Days' progress:** Resumed merge sort. The algorithm is not completely finished yet but is already working for several examples.
 
-### Day 57: Thursday, April 25, 2019
-### Day 58: Friday, April 26, 2019
+### Day 59: Thursday, April 25, 2019
+### Day 60: Friday, April 26, 2019
 **Days' progress:** Finished with the essentials of the Kubernetes Deployments tutorial. Created my first yaml, "applied" it to my local cluster, and then also edited the deployment to trigger a new rollout.
 
-### Day 59: Tuesday, April 30, 2019
-### Day 60: Thursday, May 3, 2019
-### Day 61: Tuesday, May 7, 2019
-### Day 62: Wednesday, May 8, 2019
+### Day 61: Tuesday, April 30, 2019
+### Day 62: Thursday, May 3, 2019
+### Day 63: Tuesday, May 7, 2019
+### Day 64: Wednesday, May 8, 2019
 **Days' progress:** Merge sort done in C# (left JavaScript, and used the Java implementation from the course as a reference).
 
-### Day 63: Friday, May 10, 2019
+### Day 65: Friday, May 10, 2019
 **Today's progress:** Started the course "Kyma – A Flexible Way to Connect and Extend Applications (openSAP)", and completed until unit 5.
 
-### Day 64: Tueday, May 14, 2019
+### Day 66: Tueday, May 14, 2019
 **Today's progress:** Working on merge sort, refactored C# solution.
 
-### Day 64: Wednesday, May 15, 2019
+### Day 67: Wednesday, May 15, 2019
 **Today's progress:** Merge sort, JavaScript implementation done.
 
-### Day 65: Thursday, May 16, 2019
-### Day 66: Friday, May 17, 2019
+### Day 68: Thursday, May 16, 2019
+### Day 69: Friday, May 17, 2019
 **Days' progress:** Completed the Kyma course, final quiz 30/30 points achieved.
+
+### Day 70: Tuesday, May 21, 2019
+**Today's progress:** Completed the recursion chapter quiz from the DS&A course + Completed the SAP Conversational AI first chatbot tutorial, by deploying the bot to Telegram.
+
+### Day 71: Wednesday, May 22, 2019
+**Today's progress:** Completed the recursion assignment 1 from the DS&A course.
+
+### Day 72: Thursday, May 23, 2019
+### Day 73: Friday, May 24, 2019
+**Days' progress:** Studying Kubernetes Services (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
