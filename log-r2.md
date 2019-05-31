@@ -173,3 +173,12 @@
 ### Day 72: Thursday, May 23, 2019
 ### Day 73: Friday, May 24, 2019
 **Days' progress:** Studying Kubernetes Services (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
+
+### Day 74: Tuesday, May 28, 2019
+**Days' progress:** Completed the recursion assignment 2 from the DS&A course.
+
+### Day 75: Wednesday, May 29, 2019
+**Days' progress:** Completed the recursion assignment 3 from the DS&A course, and the recursion section.
+
+### Day 76: Friday, May 31, 2019
+**Days' progress:** Completed the Kubernetes Services studying, focusing just on the basics (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
