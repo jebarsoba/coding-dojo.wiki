@@ -182,3 +182,25 @@
 
 ### Day 76: Friday, May 31, 2019
 **Days' progress:** Completed the Kubernetes Services studying, focusing just on the basics (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
+
+### Day 77: Friday, Jun 21, 2019
+**Days' progress:** Studying Kubernetes Ingress (Concepts section, https://kubernetes.io/docs/concepts/services-networking/ingress/).
+
+### Day 78: Wednesday, Jul 3, 2019
+**Days' progress:** Completed the Kubernetes Ingress studying, focusing just on the basics (Concepts section, https://kubernetes.io/docs/concepts/services-networking/ingress/).
+
+### Day 79: Thursday, Jul 4, 2019
+**Days' progress:** Started the Frontend Masters course "API Design in Node.js, v3".
+
+**Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/api-design-node-v3)
+
+### Day 80: Wednesday, Jul 10, 2019
+**Days' progress:** Completed until the "Routing & Middleware" lesson from the Node API design course.
+
+### Day 81: Thursday, Jul 11, 2019
+**Days' progress:** Completed until the "REST Routes with Express" lesson from the Node API design course.
+
+### Day 82: Friday, Jul 12, 2019
+**Days' progress:** Started the OpenUI5 quick start tutorial.
+
+**Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/api-design-node-v3)
