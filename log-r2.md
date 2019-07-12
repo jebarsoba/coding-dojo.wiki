@@ -202,5 +202,3 @@
 
 ### Day 82: Friday, Jul 12, 2019
 **Days' progress:** Started the OpenUI5 quick start tutorial.
-
-**Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/api-design-node-v3)
