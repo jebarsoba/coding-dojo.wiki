@@ -82,13 +82,13 @@
 **Days' progress:** Tower of Hanoi algorithm done, recursive approach.
 
 ### Day 37: Tuesday February 19, 2019
-**Today's progress:** Joined Sovanta yesterday. Learning Docker from guide "Get started with Docker", Parts 1, 2 and 3 (https://docs.docker.com/get-started/). Created a Docker image using an official Python runtime as the parent image, executed it and uploaded it to Docker's public registry. Then I created a service with Compose and ran it in 5 instances.
+**Today's progress:** Joined Sovanta yesterday. Learning Docker from guide [Get started with Docker](https://docs.docker.com/get-started/), Parts 1, 2 and 3. Created a Docker image using an official Python runtime as the parent image, executed it and uploaded it to Docker's public registry. Then I created a service with Compose and ran it in 5 instances.
 
 ### Day 38: Wednesday February 20, 2019
 **Today's progress:** Ran MongoDB in a container, and ran another one as the client. Then I ran MongoDB as a service with Compose, connected through Robo 3T, created a collection and inserted an item.
 
 ### Day 39: Thursday February 21, 2019
-**Today's progress:** Learning Kubernetes from tutorial "Learn Kubernetes Basics", Module 1 (https://kubernetes.io/docs/tutorials/kubernetes-basics). Created a k8s cluster using Minikube, and used minikube and kubectl CLIs to explore it.
+**Today's progress:** Learning Kubernetes from tutorial [Learn Kubernetes Basics](https://kubernetes.io/docs/tutorials/kubernetes-basics), module 1. Created a k8s cluster using Minikube, and used minikube and kubectl CLIs to explore it.
 
 ### Day 40: Monday February 25, 2019
 **Today's progress:** Kubernetes tutorial, Module 2. Created a deployment and deployed a Node.js Docker container.
@@ -121,7 +121,7 @@
 **Today's progress:** Continued working on merge sort.
 
 ### Day 50: Thursday, April 4, 2019
-**Today's progress:** Started the Hello Minikube tutorial, using my local Minikube installation instead of Katacoda. Build a new Docker image, pushed it to Docker Hub, and then created a Kubernetes deployment based on that image.
+**Today's progress:** Started the [Hello Minikube](https://kubernetes.io/docs/tutorials/hello-minikube/) tutorial, using my local Minikube installation instead of Katacoda. Build a new Docker image, pushed it to Docker Hub, and then created a Kubernetes deployment based on that image.
 
 ### Day 51: Friday, April 5, 2019
 ### Day 52: Monday, April 8, 2019
@@ -135,7 +135,7 @@
 **Today's progress:** Completed the Hello Minikube tutorial.
 
 ### Day 56: Tuesday, April 16, 2019
-**Today's progress:** Started the Kubernetes Deployments tutorial (Concepts section, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/).
+**Today's progress:** Started the [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) tutorial.
 
 ### Day 57: Tuesday, April 23, 2019
 ### Day 58: Wednesday, April 24, 2019
@@ -172,7 +172,7 @@
 
 ### Day 72: Thursday, May 23, 2019
 ### Day 73: Friday, May 24, 2019
-**Days' progress:** Studying Kubernetes Services (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
+**Days' progress:** Studying [Kubernetes Services](https://kubernetes.io/docs/concepts/services-networking/service/).
 
 ### Day 74: Tuesday, May 28, 2019
 **Days' progress:** Completed the recursion assignment 2 from the DS&A course.
@@ -181,13 +181,13 @@
 **Days' progress:** Completed the recursion assignment 3 from the DS&A course, and the recursion section.
 
 ### Day 76: Friday, May 31, 2019
-**Days' progress:** Completed the Kubernetes Services studying, focusing just on the basics (Concepts section, https://kubernetes.io/docs/concepts/services-networking/service/).
+**Days' progress:** Completed the Kubernetes Services studying, focusing just on the basics.
 
 ### Day 77: Friday, Jun 21, 2019
-**Days' progress:** Studying Kubernetes Ingress (Concepts section, https://kubernetes.io/docs/concepts/services-networking/ingress/).
+**Days' progress:** Studying [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/).
 
 ### Day 78: Wednesday, Jul 3, 2019
-**Days' progress:** Completed the Kubernetes Ingress studying, focusing just on the basics (Concepts section, https://kubernetes.io/docs/concepts/services-networking/ingress/).
+**Days' progress:** Completed the Kubernetes Ingress studying, focusing just on the basics.
 
 ### Day 79: Thursday, Jul 4, 2019
 **Days' progress:** Started the Frontend Masters course "API Design in Node.js, v3".
@@ -202,3 +202,12 @@
 
 ### Day 82: Friday, Jul 12, 2019
 **Days' progress:** Started the OpenUI5 quick start tutorial.
+
+### Day 83: Monday, Jul 15, 2019
+**Days' progress:** Finished the OpenUI5 quick start tutorial.
+
+### Day 84: Tuesday, Jul 16, 2019
+**Days' progress:** Started the OpenUI5 walkthrough tutorial, completed steps 1 to 3.
+
+### Day 85: Wednesday, Jul 17, 2019
+**Days' progress:** Completed steps 4 and 5 from the OpenUI5 walkthrough tutorial.

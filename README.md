@@ -10,15 +10,16 @@ For more info about the #100DaysOfCode movement, check the [the official site](h
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Frontend | OpenUI5 quick start | __In progress__ | 2019-07-12
-Backend | API Design in Node.js, v3 | __In progress__ | 2019-07-04
-Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | __In progress__ | 2018-05-02
+Frontend | [OpenUI5 walkthrough](https://openui5.hana.ondemand.com/#/topic/3da5f4be63264db99f2e5b04c5e853db) | __In progress__ | 2019-07-16
+Backend | API Design in Node.js, v3 (Frontend Masters) | Suspended | 2019-07-04 | 2019-07-11
+Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
-DevOps | Kubernetes Ingress, https://kubernetes.io/docs/concepts/services-networking/ingress/ | Completed | 2019-06-21 | 2019-07-03
-DevOps | Kubernetes Services, https://kubernetes.io/docs/concepts/services-networking/service/ | Completed | 2019-05-23 | 2019-05-31
-Chatbots | How To Build Your First Chatbot With SAP Conversational AI, https://cai.tools.sap/blog/build-your-first-bot-with-sap-conversational-ai/ | Completed | 2019-05-16 | 2019-05-21
+Frontend | [OpenUI5 quick start](https://openui5.hana.ondemand.com/#/topic/592f36fd077b45349a67dcb3efb46ab1) | Completed | 2019-07-12 | 2019-07-15
+DevOps | [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) | Completed | 2019-06-21 | 2019-07-03
+DevOps | [Kubernetes Services](https://kubernetes.io/docs/concepts/services-networking/service/) | Completed | 2019-05-23 | 2019-05-31
+Chatbots | [How To Build Your First Chatbot With SAP Conversational AI](https://cai.tools.sap/blog/build-your-first-bot-with-sap-conversational-ai/) | Completed | 2019-05-16 | 2019-05-21
 DevOps | Kyma – A Flexible Way to Connect and Extend Applications (openSAP) | Completed | 2019-05-10 | 2019-05-17
-DevOps | Kubernetes Deployments, https://kubernetes.io/docs/concepts/workloads/controllers/deployment/ | Completed | 2019-04-16 | 2019-04-26
-DevOps | Hello Minikube, https://kubernetes.io/docs/tutorials/hello-minikube/ | Completed | 2019-04-04 | 2019-04-12
-DevOps | Learn Kubernetes Basics (Module 1 to 5), https://kubernetes.io/docs/tutorials/kubernetes-basics | Completed | 2019-02-21 | 2019-03-07
-DevOps | Get started with Docker (Parts 1, 2 and 3), https://docs.docker.com/get-started/ | Completed | 2019-02-19 | 2019-02-21
+DevOps | [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/controllers/deployment/) | Completed | 2019-04-16 | 2019-04-26
+DevOps | [Hello Minikube](https://kubernetes.io/docs/tutorials/hello-minikube/) | Completed | 2019-04-04 | 2019-04-12
+DevOps | [Learn Kubernetes Basics (Module 1 to 5)](https://kubernetes.io/docs/tutorials/kubernetes-basics) | Completed | 2019-02-21 | 2019-03-07
+DevOps | [Get started with Docker (Parts 1, 2 and 3)](https://docs.docker.com/get-started/) | Completed | 2019-02-19 | 2019-02-21
