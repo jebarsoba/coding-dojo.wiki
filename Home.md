@@ -1,7 +1,8 @@
 # I've joined the #100DaysOfCode challenge.
 
 My progress:
-* [Round 1](100d-log-r1.md)
-* [Round 2](100d-log-r2.md)
+* [Training](https://github.com/jebarsoba/coding-dojo/wiki/Training)
+* [Round 1](https://github.com/jebarsoba/coding-dojo/wiki/Log-Round-1)
+* [Round 2](https://github.com/jebarsoba/coding-dojo/wiki/Log-Round-2)
 
 For more info about the #100DaysOfCode movement, check the [the official site](http://100daysofcode.com/).
