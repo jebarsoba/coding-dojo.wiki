@@ -217,3 +217,27 @@
 
 ### Day 87: Friday, Jul 19, 2019
 **Days' progress:** Completed steps 10 to 15 from the OpenUI5 walkthrough tutorial.
+
+### Day 88: Monday, Jul 22, 2019
+**Days' progress:** Completed steps 16 and 17 from the OpenUI5 walkthrough tutorial.
+
+### Day 89: Wednesday, Jul 24, 2019
+**Days' progress:** Completed steps 18 and 19 from the OpenUI5 walkthrough tutorial.
+
+### Day 90: Thursday, Jul 25, 2019
+**Days' progress:** Completed step 20 from the OpenUI5 walkthrough tutorial.
+
+### Day 91: Monday, Aug 5, 2019
+**Days' progress:** Completed steps 21 to 23 from the OpenUI5 walkthrough tutorial.
+
+### Day 92: Tuesday, Aug 6, 2019
+**Days' progress:** Completed step 24 from the OpenUI5 walkthrough tutorial.
+
+### Day 93: Wednesday, Aug 7, 2019
+**Days' progress:** Completed steps 25 to 26 from the OpenUI5 walkthrough tutorial.
+
+### Day 94: Thursday, Aug 8, 2019
+**Days' progress:** Completed step 27 from the OpenUI5 walkthrough tutorial.
+
+### Day 95: Friday, Aug 8, 2019
+**Days' progress:** Completed step 28 from the OpenUI5 walkthrough tutorial.
