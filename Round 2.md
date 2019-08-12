@@ -241,3 +241,6 @@
 
 ### Day 95: Friday, Aug 8, 2019
 **Days' progress:** Completed step 28 from the OpenUI5 walkthrough tutorial.
+
+### Day 96: Friday, Aug 9, 2019
+**Days' progress:** Completed step 29 from the OpenUI5 walkthrough tutorial.
