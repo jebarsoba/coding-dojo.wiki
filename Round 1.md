@@ -1,4 +1,8 @@
-# 100 days of code - Log - Round 1 (from 2018/01/29 to 2018/11/02)
+# 100 days of code - Log - Round 1 (from 2018/01/29 to 2018/11/01)
+
+## Summary
+277 days  
+Or 9 months, 4 days including the end date
 
 ### Day 0: Monday January 29, 2018
 **Today's progress:** Forked/cloned the 100D repo and resumed my work on the blog post about Error handling. For that I cloned the example I coded some months ago and started working on the local development environment setup with Visual Studio.

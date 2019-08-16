@@ -3,5 +3,6 @@ I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) chal
 
 - [My training tracker](https://github.com/jebarsoba/coding-dojo/wiki/Training)
 - #100DaysOfCode rounds:
+  - [Round 3](https://github.com/jebarsoba/coding-dojo/wiki/Round-3)
   - [Round 2](https://github.com/jebarsoba/coding-dojo/wiki/Round-2)
   - [Round 1](https://github.com/jebarsoba/coding-dojo/wiki/Round-1)

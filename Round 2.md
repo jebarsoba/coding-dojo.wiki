@@ -1,6 +1,10 @@
-# 100 days of code - Log - Round 2
+# 100 days of code - Log - Round 2 (from 2018/11/02 to 2019/08/15)
 
-## Day 0: Friday November 2, 2018
+## Summary
+287 days  
+Or 9 months, 14 days including the end date
+
+### Day 0: Friday November 2, 2018
 **Today's progress:** Queue using a linked list as the underlying data structure implemented (Section 5 - Lecture 48 - Assignment 3).
 
 ### Day 1: Monday November 5, 2018
@@ -175,72 +179,85 @@
 **Days' progress:** Studying [Kubernetes Services](https://kubernetes.io/docs/concepts/services-networking/service/).
 
 ### Day 74: Tuesday, May 28, 2019
-**Days' progress:** Completed the recursion assignment 2 from the DS&A course.
+**Today's progress:** Completed the recursion assignment 2 from the DS&A course.
 
 ### Day 75: Wednesday, May 29, 2019
-**Days' progress:** Completed the recursion assignment 3 from the DS&A course, and the recursion section.
+**Today's progress:** Completed the recursion assignment 3 from the DS&A course, and the recursion section.
 
 ### Day 76: Friday, May 31, 2019
-**Days' progress:** Completed the Kubernetes Services studying, focusing just on the basics.
+**Today's progress:** Completed the Kubernetes Services studying, focusing just on the basics.
 
 ### Day 77: Friday, Jun 21, 2019
-**Days' progress:** Studying [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/).
+**Today's progress:** Studying [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/).
 
 ### Day 78: Wednesday, Jul 3, 2019
-**Days' progress:** Completed the Kubernetes Ingress studying, focusing just on the basics.
+**Today's progress:** Completed the Kubernetes Ingress studying, focusing just on the basics.
 
 ### Day 79: Thursday, Jul 4, 2019
-**Days' progress:** Started the Frontend Masters course "API Design in Node.js, v3".
+**Today's progress:** Started the Frontend Masters course "API Design in Node.js, v3".
 
 **Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/api-design-node-v3)
 
 ### Day 80: Wednesday, Jul 10, 2019
-**Days' progress:** Completed until the "Routing & Middleware" lesson from the Node API design course.
+**Today's progress:** Completed until the "Routing & Middleware" lesson from the Node API design course.
 
 ### Day 81: Thursday, Jul 11, 2019
-**Days' progress:** Completed until the "REST Routes with Express" lesson from the Node API design course.
+**Today's progress:** Completed until the "REST Routes with Express" lesson from the Node API design course.
 
 ### Day 82: Friday, Jul 12, 2019
-**Days' progress:** Started the OpenUI5 quick start tutorial.
+**Today's progress:** Started the OpenUI5 quick start tutorial.
+
+**Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/coding-dojo/tree/master/others/openui5/quick-start)
 
 ### Day 83: Monday, Jul 15, 2019
-**Days' progress:** Finished the OpenUI5 quick start tutorial.
+**Today's progress:** Finished the OpenUI5 quick start tutorial.
 
 ### Day 84: Tuesday, Jul 16, 2019
-**Days' progress:** Started the OpenUI5 walkthrough tutorial, completed steps 1 to 3.
+**Today's progress:** Started the OpenUI5 walkthrough tutorial, completed steps 1 to 3.
+
+**Link(s) to work:** [Solutions repo](https://github.com/jebarsoba/coding-dojo/tree/master/others/openui5/walkthrough)
 
 ### Day 85: Wednesday, Jul 17, 2019
-**Days' progress:** Completed steps 4 and 5 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 4 and 5 from the OpenUI5 walkthrough tutorial.
 
 ### Day 86: Thursday, Jul 18, 2019
-**Days' progress:** Completed steps 6 to 9 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 6 to 9 from the OpenUI5 walkthrough tutorial.
 
 ### Day 87: Friday, Jul 19, 2019
-**Days' progress:** Completed steps 10 to 15 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 10 to 15 from the OpenUI5 walkthrough tutorial.
 
 ### Day 88: Monday, Jul 22, 2019
-**Days' progress:** Completed steps 16 and 17 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 16 and 17 from the OpenUI5 walkthrough tutorial.
 
 ### Day 89: Wednesday, Jul 24, 2019
-**Days' progress:** Completed steps 18 and 19 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 18 and 19 from the OpenUI5 walkthrough tutorial.
 
 ### Day 90: Thursday, Jul 25, 2019
-**Days' progress:** Completed step 20 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed step 20 from the OpenUI5 walkthrough tutorial.
 
 ### Day 91: Monday, Aug 5, 2019
-**Days' progress:** Completed steps 21 to 23 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 21 to 23 from the OpenUI5 walkthrough tutorial.
 
 ### Day 92: Tuesday, Aug 6, 2019
-**Days' progress:** Completed step 24 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed step 24 from the OpenUI5 walkthrough tutorial.
 
 ### Day 93: Wednesday, Aug 7, 2019
-**Days' progress:** Completed steps 25 to 26 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed steps 25 to 26 from the OpenUI5 walkthrough tutorial.
 
 ### Day 94: Thursday, Aug 8, 2019
-**Days' progress:** Completed step 27 from the OpenUI5 walkthrough tutorial.
+**Today's progress:** Completed step 27 from the OpenUI5 walkthrough tutorial.
 
-### Day 95: Friday, Aug 8, 2019
-**Days' progress:** Completed step 28 from the OpenUI5 walkthrough tutorial.
+### Day 95: Friday, Aug 9, 2019
+**Today's progress:** Completed step 28 from the OpenUI5 walkthrough tutorial.
 
-### Day 96: Friday, Aug 9, 2019
-**Days' progress:** Completed step 29 from the OpenUI5 walkthrough tutorial.
+### Day 96: Monday, Aug 12, 2019
+**Today's progress:** Completed step 29 from the OpenUI5 walkthrough tutorial.
+
+### Day 97: Tuesday, Aug 13, 2019
+**Today's progress:** Completed step 30 from the OpenUI5 walkthrough tutorial.
+
+### Day 98: Wednesday, Aug 14, 2019
+**Today's progress:** Completed step 31 from the OpenUI5 walkthrough tutorial.
+
+### Day 99: Thursday, Aug 15, 2019
+**Today's progress:** Completed step 32 from the OpenUI5 walkthrough tutorial.
