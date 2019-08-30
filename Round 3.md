@@ -9,3 +9,15 @@
 
 ### Day 3: Thursday August 22, 2019
 **Today's progress:** Completed step 35 from the OpenUI5 walkthrough tutorial.
+
+### Day 4: Tuesday August 27, 2019
+**Today's progress:** Completed step 36 from the OpenUI5 walkthrough tutorial.
+
+### Day 5: Wednesday August 28, 2019
+**Today's progress:** Completed step 37 from the OpenUI5 walkthrough tutorial.
+
+### Day 6: Thursday August 29, 2019
+**Today's progress:** Finished the OpenUI5 walkthrough tutorial!
+
+### Day 7: Friday August 30, 2019
+**Today's progress:** Started working on documenting what I've been doing with TDD/Unit testing in Node, thinking to maybe share it as a new blog post in the future.

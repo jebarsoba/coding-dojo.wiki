@@ -2,10 +2,10 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Frontend | [OpenUI5 walkthrough](https://openui5.hana.ondemand.com/#/topic/3da5f4be63264db99f2e5b04c5e853db) | __In progress__ | 2019-07-16
 Backend | API Design in Node.js, v3 (Frontend Masters) | Suspended | 2019-07-04 | 2019-07-11
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
+Frontend | [OpenUI5 walkthrough](https://openui5.hana.ondemand.com/#/topic/3da5f4be63264db99f2e5b04c5e853db) | Completed | 2019-07-16 | 2019-08-29
 Frontend | [OpenUI5 quick start](https://openui5.hana.ondemand.com/#/topic/592f36fd077b45349a67dcb3efb46ab1) | Completed | 2019-07-12 | 2019-07-15
 DevOps | [Kubernetes Ingress](https://kubernetes.io/docs/concepts/services-networking/ingress/) | Completed | 2019-06-21 | 2019-07-03
 DevOps | [Kubernetes Services](https://kubernetes.io/docs/concepts/services-networking/service/) | Completed | 2019-05-23 | 2019-05-31
