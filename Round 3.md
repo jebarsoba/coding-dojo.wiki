@@ -20,4 +20,6 @@
 **Today's progress:** Finished the OpenUI5 walkthrough tutorial!
 
 ### Day 7: Friday August 30, 2019
-**Today's progress:** Started working on documenting what I've been doing with TDD/Unit testing in Node, thinking to maybe share it as a new blog post in the future.
+### Day 8: Tuesday September 4, 2019
+### Day 9: Wednesday September 5, 2019
+**Days' progress:** Working on documenting what I've been doing with TDD/Unit testing in Node, focused on mocking examples. Maybe I'll share it as a new blog post in the future.
