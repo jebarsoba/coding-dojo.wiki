@@ -2,6 +2,7 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
+Frontend | [AngularJS 1.x Application Development](https://frontendmasters.com/courses/angular-app-dev/) | In progress | 2019-10-01 | 
 Backend | API Design in Node.js, v3 (Frontend Masters) | Suspended | 2019-07-04 | 2019-07-11
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20

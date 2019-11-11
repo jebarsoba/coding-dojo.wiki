@@ -22,4 +22,35 @@
 ### Day 7: Friday August 30, 2019
 ### Day 8: Tuesday September 4, 2019
 ### Day 9: Wednesday September 5, 2019
+### Day 10: Tuesday September 17, 2019
+### Day 11: Wednesday September 18, 2019
+### Day 12: Thursday September 19, 2019
+### Day 13: Tuesday September 24, 2019
+### Day 14: Friday September 27, 2019
+### Day 15: Monday September 30, 2019
 **Days' progress:** Working on documenting what I've been doing with TDD/Unit testing in Node, focused on mocking examples. Maybe I'll share it as a new blog post in the future.
+
+### Day 16: Tuesday October 1, 2019
+**Today's progress:** Worked on my presentation around TDD/Unit testing in Node + Started the Frontend Masters course "AngularJS 1.x Application Development".
+
+### Day 17: Wednesday October 2, 2019
+### Day 18: Thursday October 3, 2019
+### Day 19: Friday October 4, 2019
+### Day 20: Monday October 7, 2019
+### Day 21: Tuesday October 8, 2019
+### Day 22: Wednesday October 9, 2019
+### Day 23: Thursday October 10, 2019
+### Day 24: Friday October 11, 2019
+**Days' progress:** Worked on my presentation around TDD/Unit testing in Node.
+
+### Day 25: Monday October 14, 2019
+**Today's progress:** Presented!
+
+### Day 26: Wednesday October 16, 2019
+**Today's progress:** Writing a blog post based on the contents of my Unit testing/TDD presentation.
+
+### Day 27: Friday October 25, 2019
+**Today's progress:** Resumed the AngularJS course, and covered until "Modules & Routes".
+
+### Day 28: Friday November 11, 2019
+**Today's progress:** Resumed the AngularJS course, and covered until "Testing".
