@@ -54,3 +54,30 @@
 
 ### Day 28: Friday November 11, 2019
 **Today's progress:** Resumed the AngularJS course, and covered until "Testing".
+
+### Day 29: Friday November 29, 2019
+**Today's progress:** Resumed the AngularJS course, and covered until "Challenge 1 Solution".
+
+### Day 30: Monday December 2, 2019
+**Today's progress:** Worked on the AngularJS course, and covered until "ngModel & ngSubmit".
+
+### Day 31: Tuesday December 3, 2019
+**Today's progress:** Worked on the AngularJS course, and covered until "Challenge 2 Solution".
+
+### Day 32: Monday December 9, 2019
+**Today's progress:** AngularJS course, worked on my Firebase instance configuration and on fixing the Karma tests setup.
+
+### Day 33: Friday December 13, 2019
+### Day 34: Tuesday December 17, 2019
+### Day 35: Wednesday December 18, 2019
+**Days' progress:** AngularJS course, solved challenge 2.
+
+### Day 36: Thursday December 19, 2019
+**Today's progress:** AngularJS course, covered until Promises.
+
+### Day 37: Friday December 20, 2019
+**Days' progress:** AngularJS course, solved challenge 3.
+
+### Day 38: Monday January 6, 2020
+### Day 39: Tuesday January 14, 2020
+**Days' progress:** AngularJS course, solved challenge 4.
