@@ -76,8 +76,14 @@
 **Today's progress:** AngularJS course, covered until Promises.
 
 ### Day 37: Friday December 20, 2019
-**Days' progress:** AngularJS course, solved challenge 3.
+**Today's progress:** AngularJS course, solved challenge 3.
 
 ### Day 38: Monday January 6, 2020
 ### Day 39: Tuesday January 14, 2020
 **Days' progress:** AngularJS course, solved challenge 4.
+
+### Day 40: Wednesday January 15, 2020
+**Today's progress:** AngularJS course, solved challenge 5 and finished the course.
+
+### Day 41: Friday January 17, 2020
+**Today's progress:** Started the Frontend Masters course "Angular Core".
