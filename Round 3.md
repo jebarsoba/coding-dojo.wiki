@@ -86,4 +86,14 @@
 **Today's progress:** AngularJS course, solved challenge 5 and finished the course.
 
 ### Day 41: Friday January 17, 2020
-**Today's progress:** Started the Frontend Masters course "Angular Core".
+### Day 42: Monday January 20, 2020
+### Day 43: Tuesday January 21, 2020
+### Day 44: Tuesday January 28, 2020
+### Day 45: Sunday March 29, 2020
+### Day 46: Saturday April 04, 2020
+### Day 47: Sunday April 05, 2020
+### Day 48: Wednesday April 08, 2020
+### Day 49: Thursday April 09, 2020
+### Day 50: Friday April 10, 2020
+### Day 51: Saturday April 11, 2020
+**Days' progress:** Completed the Angular Core Frontend Masters course.
