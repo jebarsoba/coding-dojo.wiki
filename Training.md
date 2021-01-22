@@ -2,7 +2,7 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Backend | [API Design in Node.js, v3 (Frontend Masters)](https://frontendmasters.com/courses/api-design-nodejs-v3/) | In progress | 2019-07-04 | 2020-04-12
+Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
 Frontend | [Angular Core (Frontend Masters)](https://frontendmasters.com/courses/angular-core/) | Completed | 2020-01-17 | 2020-04-11

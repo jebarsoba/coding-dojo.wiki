@@ -97,3 +97,37 @@
 ### Day 50: Friday April 10, 2020
 ### Day 51: Saturday April 11, 2020
 **Days' progress:** Completed the Angular Core Frontend Masters course.
+
+### Day 52: Saturday April 18, 2020
+### Day 53: Sunday April 19, 2020
+### Day 54: Tuesday April 28, 2020
+### Day 55: Tuesday May 05, 2020
+### Day 56: Friday May 08, 2020
+### Day 57: Friday June 12, 2020
+### Day 58: Tuesday June 16, 2020
+### Day 59: Friday June 19, 2020
+### Day 60: Monday July 06, 2020
+### Day 61: Monday July 13, 2020
+### Day 62: Tuesday July 14, 2020
+**Days' progress:** Worked on the Reactive Angular with NgRx Frontend Masters course.
+
+### Day 63: Thursday January 14, 2021
+**Today's progress:** Getting organized for resuming my habitual coding practice: reviewing resources, setting up time tracker, etc.
+
+### Day 64: Friday January 15, 2021
+**Today's progress:** Preparing list DS&A topics to study.
+
+### Day 65: Monday January 18, 2021
+**Today's progress:** DS&A topic list ready (based on feedback).
+
+### Day 66: Tuesday January 19, 2021
+**Today's progress:** Started with the Big O notation topic review.
+
+### Day 67: Wednesday January 20, 2021
+**Today's progress:** Big O.
+
+### Day 68: Thursday January 21, 2021
+**Today's progress:** Finished the Big O notation topic review.
+
+### Day 69: Friday January 22, 2021
+**Today's progress:** Started with the Linked Lists topic review.
