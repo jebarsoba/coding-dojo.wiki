@@ -131,3 +131,10 @@
 
 ### Day 69: Friday January 22, 2021
 **Today's progress:** Started with the Linked Lists topic review.
+
+### Day 70: Monday January 25, 2021
+### Day 71: Tuesday January 26, 2021
+### Day 72: Wednesday January 27, 2021
+### Day 73: Thursday January 28, 2021
+### Day 74: Friday January 29, 2021
+**Days' progress:** Linked Lists.
