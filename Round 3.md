@@ -138,3 +138,14 @@
 ### Day 73: Thursday January 28, 2021
 ### Day 74: Friday January 29, 2021
 **Days' progress:** Linked Lists.
+
+### Day 75: Monday February 01, 2021
+**Today's progress:** Finished the Linked Lists topic review.
+
+### Day 76: Tuesday February 02, 2021
+**Today's progress:** Started with the Stacks and Queues topic review.
+
+### Day 77: Wednesday February 03, 2021
+### Day 78: Thursday February 04, 2021
+### Day 79: Friday February 05, 2021
+**Days' progress:** Stacks and Queues.
