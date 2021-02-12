@@ -148,4 +148,15 @@
 ### Day 77: Wednesday February 03, 2021
 ### Day 78: Thursday February 04, 2021
 ### Day 79: Friday February 05, 2021
+### Day 80: Monday February 08, 2021
 **Days' progress:** Stacks and Queues.
+
+### Day 81: Tuesday February 09, 2021
+**Today's progress:** Finished the Stacks and Queues topic review.
+
+### Day 82: Wednesday February 10, 2021
+**Today's progress:** Started with the Recursion topic review.
+
+### Day 83: Thursday February 11, 2021
+### Day 84: Friday February 12, 2021
+**Days' progress:** Recursion.
