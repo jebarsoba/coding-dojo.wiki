@@ -160,3 +160,20 @@
 ### Day 83: Thursday February 11, 2021
 ### Day 84: Friday February 12, 2021
 **Days' progress:** Recursion.
+
+### Day 85: Saturday February 13, 2021
+**Today's progress:** Finished the Recursion topic review.
+
+### Day 86: Monday February 15, 2021
+**Today's progress:** Started with the Binary Search Trees topic.
+
+### Day 87: Tuesday February 16, 2021
+### Day 88: Wednesday February 17, 2021
+### Day 89: Monday February 22, 2021
+### Day 90: Tuesday February 23, 2021
+### Day 91: Wednesday February 24, 2021
+### Day 92: Thursday February 25, 2021
+**Days' progress:** Binary Search Trees.
+
+### Day 93: Friday February 26, 2021
+**Today's progress:** Finished the Binary Search Trees topic.
