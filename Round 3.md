@@ -1,4 +1,8 @@
-# 100 days of code - Log - Round 3
+# 100 days of code - Log - Round 3 (from 2019/08/16 to 2021/03/21)
+
+## Summary
+584 days  
+Or 1 year, 7 months, 6 days including the end date
 
 ### Day 0: Friday August 16, 2019
 **Today's progress:** Completed step 33 from the OpenUI5 walkthrough tutorial.
@@ -177,3 +181,17 @@
 
 ### Day 93: Friday February 26, 2021
 **Today's progress:** Finished the Binary Search Trees topic.
+
+### Day 94: Sunday February 28, 2021
+**Today's progress:** Wrapped-up DS&A notes document, and picked LeetCode problems list to kick-off new stage.
+
+### Day 95: Monday March 01, 2021
+**Today's progress:** Solved Leetcode problem 771, Jewels and Stones.
+
+### Day 96: Tuesday March 02, 2021
+**Today's progress:** Started with Leetcode problem 1689, Partitioning Into Minimum Number Of Deci-Binary Numbers.
+
+### Day 97: Wednesday March 03, 2021
+### Day 98: Friday March 05, 2021
+### Day 99: Monday March 08, 2021
+**Days' progress:** Leetcode problem 1689.
