@@ -1,7 +1,7 @@
 # Must-Knows - JavaScript - Event loop
 > In a nutshell, _“It is what allows a JavaScript engine to perform non-blocking I/O operations, despite the fact that JavaScript is single-threaded, by offloading operations to the system kernel whenever possible”_
 
-JS __concurrency model__ is based on it.
+JS __concurrency model__ is based on it.  
 [[/images/the_javascript_runtime_environment_example.svg]]
 
 ## Components of a JS runtime
