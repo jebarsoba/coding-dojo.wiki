@@ -1,5 +1,5 @@
 # My coding practice approach
-I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) challenge as a way to organize my habitual coding practice. I invest at least "some time" every day, not strictly one hour, and only the days I find the space to do it. I'm also  tracking the trainings I take:
+I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) challenge as a way to organize my habitual coding practice. I invest at least "some time" every day, not strictly one hour, and only the days I find the space to do it (probably 5-10% of my working hours?). I'm also tracking the trainings I take:
 
 - [My training tracker](https://github.com/jebarsoba/coding-dojo/wiki/Training)
 - #100DaysOfCode rounds:
@@ -7,3 +7,8 @@ I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) chal
   - [Round 3](https://github.com/jebarsoba/coding-dojo/wiki/Round-3)
   - [Round 2](https://github.com/jebarsoba/coding-dojo/wiki/Round-2)
   - [Round 1](https://github.com/jebarsoba/coding-dojo/wiki/Round-1)
+
+# My tech stack "Must-Knows"
+Beyond coding, I review/study "essential" technical topics and take notes while doing it:
+- [JavaScript - Event loop](https://github.com/jebarsoba/coding-dojo/wiki/notes/js/event-loop)
+- [Linux - LFS101x](https://github.com/jebarsoba/coding-dojo/wiki/notes/linux/lfs101x)

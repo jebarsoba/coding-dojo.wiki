@@ -35,3 +35,66 @@
 
 ### Day 11: Friday March 26, 2021
 **Today's progress:** Finished with Leetcode problem 53.
+
+### Day 12: Monday March 29, 2021
+**Today's progress:** Started with Leetcode problem 88, Merge Sorted Array.
+
+### Day 13: Friday June 18, 2021
+**Today's progress:** Resumed the practice (Leetcode problem 88).
+
+### Day 14: Thursday June 24, 2021
+**Today's progress:** Leetcode problem 88.
+
+### Day 15: Friday June 25, 2021
+**Today's progress:** Leetcode problem 88.
+
+### Day 16: Wednesday July 07, 2021
+**Today's progress:** Leetcode problem 88.
+
+### Day 17: Tuesday July 13, 2021
+**Today's progress:** Finished with Leetcode problem 88, added prettier/husky and started with problem 141 (Linked List Cycle).
+
+### Day 18: Friday July 16, 2021
+**Today's progress:** Started with the Event loop topic review.
+
+### Day 19: Tuesday July 20, 2021
+**Today's progress:** Leetcode problem 141.
+
+### Day 20: Friday July 23, 2021
+**Today's progress:** Event loop topic review.
+
+### Day 21: Tuesday August 03, 2021
+**Today's progress:** Finished With Leetcode problem 141, with two different approaches.
+
+### Day 22: Friday August 06, 2021
+**Today's progress:** Event loop topic review.
+
+### Day 23: Tuesday August 10, 2021
+**Today's progress:** Started with Leetcode problem 155, Min Stack.
+
+### Day 24: Friday August 13, 2021
+**Today's progress:** Event loop topic review.
+
+### Day 25: Tuesday August 17, 2021
+**Today's progress:** Finished with Leetcode problem 155.
+
+### Day 26: Thursday August 19, 2021
+**Today's progress:** Started the Linux Foundation course Introduction to Linux (LFS101x).
+
+### Day 27: Saturday August 21, 2021
+**Today's progress:** LFS101x: Completed Chapter 1.
+
+### Day 28: Monday August 23, 2021
+**Today's progress:** LFS101x.
+
+### Day 29: Tuesday August 24, 2021
+**Today's progress:** Started with Leetcode problem 160, Intersection of Two Linked Lists.
+
+### Day 30: Wednesday August 25, 2021
+**Today's progress:** LFS101x.
+
+### Day 31: Thursday August 26, 2021
+**Today's progress:** LFS101x: Completed Chapter 2.
+
+### Day 32: Thursday August 26, 2021
+**Today's progress:** Finished with the Event loop topic review.
