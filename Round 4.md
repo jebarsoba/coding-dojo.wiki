@@ -98,3 +98,24 @@
 
 ### Day 32: Thursday August 26, 2021
 **Today's progress:** Finished with the Event loop topic review.
+
+### Day 33: Thursday September 02, 2021
+**Today's progress:** Leetcode problem 160.
+
+### Day 34: Friday September 03, 2021
+**Today's progress:** Started with the JavaScript Prototypes topic review.
+
+### Day 35: Wednesday September 08, 2021
+**Today's progress:** Leetcode problem 160.
+
+### Day 36: Tuesday September 14, 2021
+**Today's progress:** Leetcode problem 160.
+
+### Day 37: Monday September 20, 2021
+**Today's progress:** LFS101x.
+
+### Day 38: Tuesday September 21, 2021
+**Today's progress:** Finished With Leetcode problem 160, with two different approaches.
+
+### Day 39: Friday September 24, 2021
+**Today's progress:** JavaScript Prototypes topic review.
