@@ -4,15 +4,21 @@
 
 ## Package management
 ### Debian (dpkg / APT)
-* dpkg: Underlying package manager; Install, remove and build packages
-* APT (Advanced Package Tool): Higher-level package manager; Download and install packages, and satisfy their dependencies
+* dpkg:
+  * __Low Level package manager__
+  * Unpack individual packages and get the software installed correctly
+* APT (Advanced Package Tool):
+  * __High-level package manager__
+  * Download and install packages, and satisfy their dependencies, calling the Low Level package manager as needed
 * Software manager (graphical package manager):
   * Ubuntu -> Ubuntu Software Center
 
 ### Red Hat (RPM / Yum)
-* RPM: Underlying package manager
-* Higher-level package manager:
+* RPM: Low Level package manager
+* High-level package manager:
   * RHEL / CentOS / Fedora -> Yum or dnf
   * openSUSE -> zypper
 * Software manager (graphical package manager):
   * openSUSE -> YaST (Yet another Setup Tool)
+
+[[/images/Package_Managers.png]]

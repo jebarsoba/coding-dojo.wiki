@@ -3,3 +3,4 @@
 - [Chapter 4: Graphical Interface](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch4)
 - [Chapter 5: System Configuration from the Graphical Interface](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch5)
 - [Chapter 6: Common Applications](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch6)
+- [Chapter 7: Command Line Operations](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch7)
