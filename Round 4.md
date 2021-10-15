@@ -115,7 +115,25 @@
 **Today's progress:** LFS101x.
 
 ### Day 38: Tuesday September 21, 2021
-**Today's progress:** Finished With Leetcode problem 160, with two different approaches.
+**Today's progress:** Finished with Leetcode problem 160, with two different approaches.
 
 ### Day 39: Friday September 24, 2021
 **Today's progress:** JavaScript Prototypes topic review.
+
+### Day 40: Friday September 24, 2021
+**Today's progress:** LFS101x.
+
+### Day 41: Wednesday September 29, 2021
+**Today's progress:** Started with Leetcode problem 169, Majority Element.
+
+### Day 42: Friday October 01, 2021
+**Today's progress:** LFS101x.
+
+### Day 43: Wednesday October 06, 2021
+**Today's progress:** Finished with Leetcode problem 169, Majority Element, with two different approaches.
+
+### Day 44: Tuesday October 12, 2021
+**Today's progress:** Started with Leetcode problem 172, Factorial Trailing Zeroes.
+
+### Day 45: Friday October 15, 2021
+**Today's progress:** Finished with JavaScript Prototypes topic review.
