@@ -10,5 +10,6 @@ I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) chal
 
 # My tech stack "Must-Knows"
 Beyond coding, I review/study "essential" technical topics and take notes while doing it:
+- [JavaScript - Prototypes](https://github.com/jebarsoba/coding-dojo/wiki/prototypes)
 - [JavaScript - Event loop](https://github.com/jebarsoba/coding-dojo/wiki/event-loop)
 - [Linux - LFS101x](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x)
