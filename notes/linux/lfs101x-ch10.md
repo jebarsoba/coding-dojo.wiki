@@ -68,5 +68,5 @@
   * Archive file is called __tarball__
   * `tar xvf mydir.tar`: Extract all
   * `tar zcvf mydir.tar.gz mydir`: Archive and compress with gzip
-  * `tar jcvf mydir.tar.gz mydir`: Archive and compress with bzip2
-  * `tar Jcvf mydir.tar.gz mydir`: Archive and compress with xz
+  * `tar jcvf mydir.tar.bzip2 mydir`: Archive and compress with bzip2
+  * `tar Jcvf mydir.tar.xz mydir`: Archive and compress with xz
