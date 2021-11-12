@@ -100,6 +100,7 @@
       * atime: last accessed
       * mtime: last modified
   * `find / -size +10M -exec command {} ’;’`: Searches for files greater than 10 MB and runs a command on those
+  * `find . -type d -name node_modules -prune -exec rm -rf {} ';'`: Remove all node_modules directories recursively
 
 ### Wildcards
 * `?`: Any single character

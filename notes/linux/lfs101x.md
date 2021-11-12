@@ -10,3 +10,4 @@
 - [Chapter 11: Text Editors](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch11)
 - [Chapter 12: User Environment](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch12)
 - [Chapter 13: Manipulating Text](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch13)
+- [Chapter 14: Network Operations](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch14)

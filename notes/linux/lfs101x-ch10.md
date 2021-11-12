@@ -7,6 +7,7 @@
     * _Edit `/etc/fstab` to make it available upon boot_
   * `sudo umount /home`: Unmount device
   * `mount` or `df -Th` or `cat /proc/mounts`: Display info about mounted filesystems
+    > `du -cha --max-depth=1 /var | grep -E "M|G" | sort -h`: __*Find out what is taking up the space*__
 
 ## NFS (Network Filesystem)
 * Server
