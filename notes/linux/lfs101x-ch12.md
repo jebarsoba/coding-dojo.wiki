@@ -17,6 +17,7 @@
 
 ## Environment variables
 > _By default, env vars created within a script are only available to the current shell; Use `export` to allow child processes to see it_
+> _If any child process modifies the value of an exported var, the parent will not see these changes (as vars are actually copied)_
 * `set`, `env` or `export`: Show current env vars
 * __To add a new env var for good:__
   1. Edit ~/.bashrc and add line `export VARIABLE=value`
