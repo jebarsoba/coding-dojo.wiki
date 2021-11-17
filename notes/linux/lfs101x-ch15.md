@@ -29,7 +29,7 @@ fi
 echo $1
 exit 0
 ```
-* `elif` example
+* `elif` statement example
 ```bash
 if [ sometest ] ; then
     echo Passed test1 
