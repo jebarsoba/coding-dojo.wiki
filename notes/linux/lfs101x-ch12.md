@@ -10,6 +10,9 @@
 
 ## Users and groups
 * All users are assigned with a __uid__ (Unique User ID)
+  * 0 is root
+  * 1 - 99 is reserved for predefined accounts
+  * 100 - 999 is reserved for system accounts and groups
   * Normal users > 1000
 * Groups are collections of accounts with shared permissions
   * `/etc/group` contains the list of groups and their members

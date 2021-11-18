@@ -14,3 +14,4 @@
 - [Chapter 15: The Bash Shell and Basic Scripting](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch15)
 - [Chapter 16: More on Bash Shell Scripting](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch16)
 - [Chapter 17: Printing](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch17)
+- [Chapter 18: Local Security Principles](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x-ch18)
