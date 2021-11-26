@@ -12,4 +12,6 @@ I've borrowed some parts of the [#100DaysOfCode](http://100daysofcode.com/) chal
 Beyond coding, I review/study "essential" technical topics and take notes while doing it:
 - [JavaScript - Prototypes](https://github.com/jebarsoba/coding-dojo/wiki/prototypes)
 - [JavaScript - Event loop](https://github.com/jebarsoba/coding-dojo/wiki/event-loop)
+- [Fundamentals - Type systems](https://github.com/jebarsoba/coding-dojo/wiki/type-systems)
 - [Linux - LFS101x](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x)
+- [TypeScript - Fundamentals](https://github.com/jebarsoba/coding-dojo/wiki/typescript-v3)

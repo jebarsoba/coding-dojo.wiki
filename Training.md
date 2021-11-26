@@ -2,10 +2,11 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-DevOps | [LFS101x: Introduction to Linux, 7th edition (Linux Foundation)](https://www.edx.org/course/introduction-to-linux), 40-60 hours | In progress | 2021-08-19
+Full stack | [TypeScript Fundamentals, v3](https://frontendmasters.com/courses/typescript-v3/) | In progress | 2021-11-23
 Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
+DevOps | [LFS101x: Introduction to Linux, 7th edition (Linux Foundation)](https://www.edx.org/course/introduction-to-linux), *40-60 hours* | Completed | 2021-08-19 | 2021-11-18
 Frontend | [Angular Core (Frontend Masters)](https://frontendmasters.com/courses/angular-core/) | Completed | 2020-01-17 | 2020-04-11
 Frontend | [AngularJS 1.x Application Development (Frontend Masters)](https://frontendmasters.com/courses/angular-app-dev/) | Completed | 2019-10-01 | 2020-01-15
 Frontend | [OpenUI5 walkthrough](https://openui5.hana.ondemand.com/#/topic/3da5f4be63264db99f2e5b04c5e853db) | Completed | 2019-07-16 | 2019-08-29
@@ -18,3 +19,14 @@ DevOps | [Kubernetes Deployments](https://kubernetes.io/docs/concepts/workloads/
 DevOps | [Hello Minikube](https://kubernetes.io/docs/tutorials/hello-minikube/) | Completed | 2019-04-04 | 2019-04-12
 DevOps | [Learn Kubernetes Basics (Module 1 to 5)](https://kubernetes.io/docs/tutorials/kubernetes-basics) | Completed | 2019-02-21 | 2019-03-07
 DevOps | [Get started with Docker (Parts 1, 2 and 3)](https://docs.docker.com/get-started/) | Completed | 2019-02-19 | 2019-02-21
+
+## Wishlist
+# Full stack
+* [CSS In-Depth, v2](https://frontendmasters.com/courses/css-in-depth-v2/)
+* [Deep JavaScript Foundations, v3](https://frontendmasters.com/courses/deep-javascript-v3/)
+* [Node.js Application Development (LFW211)](https://training.linuxfoundation.org/training/nodejs-application-development-lfw211/)
+
+# DevOps
+* [DevOps with SAP BTP](https://help.sap.com/learning-journeys/2297e49af15c4ebba9246efb18fc5d96?mode=teched)
+* [Kubernetes for Developers (LFD259)](https://training.linuxfoundation.org/training/kubernetes-for-developers/)
+* [HashiCorp Certified: Terraform Associate 2021](https://www.udemy.com/course/terraform-beginner-to-advanced/)

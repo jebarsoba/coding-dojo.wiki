@@ -137,3 +137,33 @@
 
 ### Day 45: Friday October 15, 2021
 **Today's progress:** Finished with JavaScript Prototypes topic review.
+
+### Day 46: Tuesday October 19, 2021
+**Today's progress:** Finished with Leetcode problem 172, Factorial Trailing Zeroes.
+
+### Day 47: Tuesday October 26, 2021
+**Today's progress:** Started with Leetcode problem 189, Rotate Array.
+
+### Day 48: Friday November 12, 2021
+**Today's progress:** Finished with Leetcode problem 189, Rotate Array, with two different approaches + LFS101x.
+
+### Day 49: Monday November 15, 2021
+**Today's progress:** Started with Leetcode problem 198, House Robber.
+
+### Day 50: Tuesday November 16, 2021
+**Today's progress:** LFS101x.
+
+### Day 51: Wednesday November 17, 2021
+**Today's progress:** LFS101x.
+
+### Day 52: Thursday November 18, 2021
+**Today's progress:** Finished the Linux Foundation course Introduction to Linux (LFS101x).
+
+### Day 53: Tuesday November 23, 2021
+**Today's progress:** Started the Frontend Masters course TypeScript Fundamentals, v3.
+
+### Day 54: Thursday November 25, 2021
+**Today's progress:** TypeScript Fundamentals, v3.
+
+### Day 55: Friday November 26, 2021
+**Today's progress:** Finished with Leetcode problem 198, House Robber + TypeScript Fundamentals, v3.
