@@ -167,3 +167,15 @@
 
 ### Day 55: Friday November 26, 2021
 **Today's progress:** Finished with Leetcode problem 198, House Robber + TypeScript Fundamentals, v3.
+
+### Day 55: Friday November 26, 2021
+**Today's progress:** Finished with Leetcode problem 198, House Robber + TypeScript Fundamentals, v3.
+
+### Day 56: Monday November 29, 2021
+**Today's progress:** TypeScript Fundamentals, v3.
+
+### Day 57: Tuesday November 30, 2021
+**Today's progress:** Started with Leetcode problem 202, Happy number.
+
+### Day 58: Friday December 03, 2021
+**Today's progress:** Finished with Leetcode problem 202, Happy number.

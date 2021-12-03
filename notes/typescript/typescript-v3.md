@@ -63,6 +63,7 @@
 
 ## Types
 * `any` is the most flexible type in TypeScript, *like the vanilla JavaScript variable rules*
+  > _Whatever type you like `|` any is any!_
 * `let endTime: Date` has a **type annotation**, *to enforce types*
 > When I define return types like this `function add(a: number, b: number): number {}`, I state my intentions upfront; i.e. When we're declaring the function, and not when we're using it
 * To type an car  `Object` like "2002 Toyota Corolla" we can do:
@@ -204,3 +205,51 @@
 
   const val: NestedNumbers = [3, 4, [5, 6, [7]], 221]
   ```
+* Exercise / example on how to describe JSON using types:
+```typescript
+// @errors: 2578
+type JSONObject = { [k: string]: JSONValue }
+type JSONArray = JSONValue[]
+type JSONValue = number | string | boolean | null | JSONObject | JSONArray
+
+////// DO NOT EDIT ANY CODE BELOW THIS LINE //////
+function isJSON(arg: JSONValue) { }
+
+// POSITIVE test cases (must pass)
+isJSON("hello")
+isJSON([4, 8, 15, 16, 23, 42])
+isJSON({ greeting: "hello" })
+isJSON(false)
+isJSON(true)
+isJSON(null)
+isJSON({ a: { b: [2, 3, "foo"] } })
+
+// NEGATIVE test cases (must fail)
+// @ts-expect-error
+isJSON(() => "")
+// @ts-expect-error
+isJSON(class { })
+// @ts-expect-error
+isJSON(undefined)
+// @ts-expect-error
+isJSON(new BigInt(143))
+// @ts-expect-error
+isJSON(isJSON)
+```
+
+## Functions
+* **Call signatures**:
+  ```typescript
+  // With interfaces...
+  interface TwoNumberCalculation {
+    (x: number, y: number): number
+  }
+
+  // With types...
+  type TwoNumberCalc = (x: number, y: number) => number
+
+  const add: TwoNumberCalculation = (a, b) => a + b
+
+  const subtract: TwoNumberCalc = (a, b) => a - b
+  ```
+> _The return value of a void function is intended to be ignored_; On the other hand, if we use `undefined` as a return type instead, then the compiler will specifically expect an `undefined` to be returned
