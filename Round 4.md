@@ -179,3 +179,12 @@
 
 ### Day 58: Friday December 03, 2021
 **Today's progress:** Finished with Leetcode problem 202, Happy number.
+
+### Day 59: Monday December 06, 2021
+**Today's progress:** Started with Leetcode problem 204, Count primes.
+
+### Day 60: Tuesday December 07, 2021
+**Today's progress:** Leetcode problem 204, Count primes.
+
+### Day 61: Friday December 10, 2021
+**Today's progress:** Finished with Leetcode problem 204, Count primes.
