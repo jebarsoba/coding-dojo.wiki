@@ -2,10 +2,10 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Full stack | [TypeScript Fundamentals, v3](https://frontendmasters.com/courses/typescript-v3/) | In progress | 2021-11-23
 Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
+Full stack | [TypeScript Fundamentals, v3](https://frontendmasters.com/courses/typescript-v3/) | Completed | 2021-11-23 | 2021-12-27
 DevOps | [LFS101x: Introduction to Linux, 7th edition (Linux Foundation)](https://www.edx.org/course/introduction-to-linux), *40-60 hours* | Completed | 2021-08-19 | 2021-11-18
 Frontend | [Angular Core (Frontend Masters)](https://frontendmasters.com/courses/angular-core/) | Completed | 2020-01-17 | 2020-04-11
 Frontend | [AngularJS 1.x Application Development (Frontend Masters)](https://frontendmasters.com/courses/angular-app-dev/) | Completed | 2019-10-01 | 2020-01-15
