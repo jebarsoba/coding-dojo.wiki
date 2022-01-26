@@ -2,6 +2,7 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
+Backend | [LFW211: Node.js Application Development (Linux Foundation)](https://training.linuxfoundation.org/training/node-js-application-development-lfs211-jsnad-exam-bundle/) | In progress | 2021-12-30 | 
 Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
@@ -24,7 +25,6 @@ DevOps | [Get started with Docker (Parts 1, 2 and 3)](https://docs.docker.com/ge
 # Full stack
 * [CSS In-Depth, v2](https://frontendmasters.com/courses/css-in-depth-v2/)
 * [Deep JavaScript Foundations, v3](https://frontendmasters.com/courses/deep-javascript-v3/)
-* [Node.js Application Development (LFW211)](https://training.linuxfoundation.org/training/nodejs-application-development-lfw211/)
 
 # DevOps
 * [DevOps with SAP BTP](https://help.sap.com/learning-journeys/2297e49af15c4ebba9246efb18fc5d96?mode=teched)
