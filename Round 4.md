@@ -188,3 +188,78 @@
 
 ### Day 61: Friday December 10, 2021
 **Today's progress:** Finished with Leetcode problem 204, Count primes.
+
+### Day 62: Tuesday December 14, 2021
+**Today's progress:** Leetcode problem 205, Isomorphic strings.
+
+### Day 63: Wednesday December 15, 2021
+**Today's progress:** Leetcode problem 226, Invert Binary Tree.
+
+### Day 64: Monday December 20, 2021
+**Today's progress:** Leetcode problem 242, Valid Anagram.
+
+### Day 65: Tuesday December 21, 2021
+**Today's progress:** Leetcode problem 371, Sum of Two Integers.
+
+### Day 66: Thursday December 23, 2021
+**Today's progress:** Leetcode problem 448, Find All Numbers Disappeared in an Array.
+
+### Day 67: Thursday December 30, 2021
+**Today's progress:** Leetcode problem 557, Reverse Words in a String III + LFW211: Node.js Application Development (Linux Foundation).
+
+### Day 68: Monday January 03, 2022
+**Today's progress:** Leetcode problem 572, Subtree of Another Tree.
+
+### Day 69: Tuesday January 04, 2022
+**Today's progress:** Leetcode problem 605, Can Place Flowers.
+
+### Day 70: Wednesday January 05, 2022
+**Today's progress:** Leetcode problem 617, Merge Two Binary Trees.
+
+### Day 71: Thursday January 06, 2022
+**Today's progress:** Leetcode problem 665, Non-decreasing Array.
+
+### Day 72: Friday January 07, 2022
+**Today's progress:** Started with Leetcode problem 669, Trim a Binary Search Tree.
+
+### Day 73: Monday January 10, 2022
+**Today's progress:** Finished with Leetcode problem 669, Trim a Binary Search Tree.
+
+### Day 74: Tuesday January 11, 2022
+**Today's progress:** Leetcode problem 674, Longest Continuous Increasing Subsequence.
+
+### Day 75: Wednesday January 12, 2022
+**Today's progress:** Leetcode problem 589, N-ary Tree Preorder Traversal (recursive approach).
+
+### Day 76: Friday January 14, 2022
+**Today's progress:** Leetcode problem 589, N-ary Tree Preorder Traversal (iterative approach) + LFW211: Node.js Application Development (Linux Foundation).
+
+### Day 77: Monday January 17, 2022
+**Today's progress:** Started with Leetcode problem 703, Kth Largest Element in a Stream.
+
+### Day 78: Tuesday January 18, 2022
+**Today's progress:** Finished with Leetcode problem 703, Kth Largest Element in a Stream.
+
+### Day 79: Wednesday January 19, 2022
+**Today's progress:** Started with Leetcode problem 705, Design HashSet.
+
+### Day 80: Thursday January 20, 2022
+**Today's progress:** Finished with Leetcode problem 705, Design HashSet + LFW211: Node.js Application Development (Linux Foundation).
+
+### Day 81: Friday January 21, 2022
+**Today's progress:** LFW211: Node.js Application Development (Linux Foundation).
+
+### Day 82: Monday January 24, 2022
+**Today's progress:** Started with Leetcode 849, Maximize Distance to Closest Person.
+
+### Day 83: Tuesday January 25, 2022
+**Today's progress:** Leetcode 849, Maximize Distance to Closest Person.
+
+### Day 84: Wednesday January 26, 2022
+**Today's progress:** Finished with Leetcode 849, Maximize Distance to Closest Person.
+
+### Day 85: Thursday January 27, 2022
+**Today's progress:** Wrote the tests for Leetcode problems 226, 572, 617 and 669.
+
+### Day 86: Friday January 28, 2022
+**Today's progress:** Leetcode 852, Peak Index in a Mountain Array LFW211: Node.js Application Development (Linux Foundation)
