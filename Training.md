@@ -25,6 +25,7 @@ DevOps | [Get started with Docker (Parts 1, 2 and 3)](https://docs.docker.com/ge
 # Full stack
 * [CSS In-Depth, v2](https://frontendmasters.com/courses/css-in-depth-v2/)
 * [Deep JavaScript Foundations, v3](https://frontendmasters.com/courses/deep-javascript-v3/)
+* [Refactoring from Anemic Domain Model Towards a Rich One](https://www.pluralsight.com/courses/refactoring-anemic-domain-model)
 
 # DevOps
 * [DevOps with SAP BTP](https://help.sap.com/learning-journeys/2297e49af15c4ebba9246efb18fc5d96?mode=teched)

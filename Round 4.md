@@ -263,3 +263,9 @@
 
 ### Day 86: Friday January 28, 2022
 **Today's progress:** Leetcode 852, Peak Index in a Mountain Array LFW211: Node.js Application Development (Linux Foundation)
+
+### Day 87: Friday February 18, 2022
+**Today's progress:** Leetcode 1160, Find Words That Can Be Formed by Characters.
+
+### Day 88: Monday February 21, 2022
+**Today's progress:** Leetcode 1160, Find Words That Can Be Formed by Characters. Finished *Must Do Easy Questions* list!
