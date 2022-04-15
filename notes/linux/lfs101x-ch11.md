@@ -51,7 +51,7 @@
   * `u`: Undo previous operation
   * `yy`: Copy current line
   * `"cY`: Copy current line into `c` buffer
-  * `"cp`: Past contents of `c` buffer after current line
+  * `"cp`: Paste contents of `c` buffer after current line
   * `P`: Paste
   * `:! wc %`: Run external _word count_ command on current file
   * `cw`: Replace word with input
