@@ -1,0 +1,11 @@
+# Must-Knows - PHP
+## Intro
+* Create by Rasmus Lerdorf in 1994
+* PHP is a recursive acronym that means "PHP Hypertext Preprocessor"
+* Interpreted
+
+## Type system
+* **Dynamic** (weak-typed), as type-checking is performed at runtime
+* **Nominal**, as the name of the class determines the type of an object, like in Java; So, *it's **not** Duck-typed*
+* **Type Juggling**: PHP does not support explicit type definition in variable declaration; i.e. If a string value is assigned to variable `$var`, `$var` becomes a string
+* **Type declarations**: Can be added to function arguments, return values and, since v7.4, class properties

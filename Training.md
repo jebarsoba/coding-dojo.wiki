@@ -2,6 +2,7 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
+Backend | [PHP Tutorial for Absolute Beginners - PHP Course 2021](https://www.youtube.com/watch?v=yXzWfZ4N4xU) | In progress | 2022-04-21 | 
 Backend | [LFW211: Node.js Application Development (Linux Foundation)](https://training.linuxfoundation.org/training/node-js-application-development-lfs211-jsnad-exam-bundle/) | In progress | 2021-12-30 | 
 Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29

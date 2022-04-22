@@ -15,5 +15,6 @@ Beyond coding, I review/study "essential" technical topics and take notes while 
 - [JavaScript - Polymorphism](https://github.com/jebarsoba/coding-dojo/wiki/polymorphism)
 - [JavaScript - Event loop](https://github.com/jebarsoba/coding-dojo/wiki/event-loop)
 - [TypeScript - Fundamentals](https://github.com/jebarsoba/coding-dojo/wiki/typescript-v3)
+- [PHP](https://github.com/jebarsoba/coding-dojo/wiki/php)
 - [Node.js - LFW211](https://github.com/jebarsoba/coding-dojo/wiki/lfw211)
 - [Linux - LFS101x](https://github.com/jebarsoba/coding-dojo/wiki/lfs101x)

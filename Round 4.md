@@ -269,3 +269,39 @@
 
 ### Day 88: Monday February 21, 2022
 **Today's progress:** Leetcode 1160, Find Words That Can Be Formed by Characters. Finished *Must Do Easy Questions* list!
+
+### Day 89: Tuesday March 08, 2022
+**Today's progress:** Avature home project.
+
+### Day 90: Wednesday March 09, 2022
+**Today's progress:** Avature home project.
+
+### Day 91: Thursday March 10, 2022
+**Today's progress:** Avature home project.
+
+### Day 92: Friday March 11, 2022
+**Today's progress:** Avature home project.
+
+### Day 93: Saturday March 12, 2022
+**Today's progress:** Avature home project.
+
+### Day 94: Sunday March 13, 2022
+**Today's progress:** Avature home project.
+
+### Day 95: Monday March 14, 2022
+**Today's progress:** Avature home project.
+
+### Day 96: Tuesday March 15, 2022
+**Today's progress:** Avature home project.
+
+### Day 97: Wednesday March 16, 2022
+**Today's progress:** Presentation for Avature home project.
+
+### Day 98: Thursday March 17, 2022
+**Today's progress:** Presentation for Avature home project.
+
+### Day 99: Thursday April 21, 2022
+**Today's progress:** Started with PHP Codeholic's course.
+
+### Day 100: Thursday April 21, 2022
+**Today's progress:** PHP Codeholic's course.
