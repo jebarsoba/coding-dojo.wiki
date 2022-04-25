@@ -9,3 +9,33 @@
 * **Nominal**, as the name of the class determines the type of an object, like in Java; So, *it's **not** Duck-typed*
 * **Type Juggling**: PHP does not support explicit type definition in variable declaration; i.e. If a string value is assigned to variable `$var`, `$var` becomes a string
 * **Type declarations**: Can be added to function arguments, return values and, since v7.4, class properties
+
+## Variables
+### Types
+1. String
+1. Integer
+1. Float
+1. Boolean
+1. Null
+1. Array
+1. Object
+1. Resource
+
+### Declaration
+```php
+$name = 'Jorge';
+$age = 41;
+$isMale = true;
+$height = 1.81;
+$salary = null;
+```
+
+## Constants
+```php
+define('PI', 3.14);
+echo PI;
+var_dump(defined('PI')); // true
+echo PHP_INT_MAX; // 9223372036854775807
+```
+
+Predefined constants: https://www.php.net/manual/en/reserved.constants.php.
