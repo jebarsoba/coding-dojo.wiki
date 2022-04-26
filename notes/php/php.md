@@ -6,8 +6,9 @@
 
 ## Type system
 * **Dynamic** (weak-typed), as type-checking is performed at runtime
-* **Nominal**, as the name of the class determines the type of an object, like in Java; So, *it's **not** Duck-typed*
-* **Type Juggling**: PHP does not support explicit type definition in variable declaration; i.e. If a string value is assigned to variable `$var`, `$var` becomes a string
+* **Nominal**, as the name of the class determines the type of an object, like in C#; So, *it's **not** Duck-typed*
+* **Type juggling**: PHP does not support explicit type definition in variable declaration; i.e. If a string value is assigned to variable `$var`, `$var` becomes a string
+* **Type coercion**: Automatic conversion of values from one data type to another, such as strings to numbers; e.g. `is_numeric("5.6")` will return true (like JavaScript)
 * **Type declarations**: Can be added to function arguments, return values and, since v7.4, class properties
 
 ## Variables
