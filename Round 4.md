@@ -1,4 +1,8 @@
-# 100 days of code - Log - Round 4
+# 100 days of code - Log - Round 4 (from 2021/03/09 to 2022/04/21)
+
+## Summary
+409 days
+Or 1 year, 1 month, 13 days including the end date
 
 ### Day 0: Tuesday March 09, 2021
 **Today's progress:** Finished with Leetcode problem 1689.
