@@ -40,3 +40,14 @@ echo PHP_INT_MAX; // 9223372036854775807
 ```
 
 Predefined constants: https://www.php.net/manual/en/reserved.constants.php.
+
+## Associative arrays
+PHP-specific type of arrays that use named keys that you assign to them:
+```php
+$age = array("Jorge" => 41, "Pau" => 42, "Male" => 4);
+```
+
+## Equality operators
+Same as JavaScript:
+* `==` just checks the values, not the types
+* `===` values and types
