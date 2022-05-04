@@ -51,3 +51,6 @@ $age = array("Jorge" => 41, "Pau" => 42, "Male" => 4);
 Same as JavaScript:
 * `==` just checks the values, not the types
 * `===` values and types
+
+## Superglobals
+Predefined variables available in all scopes, such as `$_SERVER`.
