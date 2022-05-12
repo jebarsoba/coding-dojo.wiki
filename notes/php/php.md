@@ -32,6 +32,7 @@ $salary = null;
 ```
 
 ## Constants
+### Regular constants
 ```php
 define('PI', 3.14);
 echo PI;
@@ -40,6 +41,9 @@ echo PHP_INT_MAX; // 9223372036854775807
 ```
 
 Predefined constants: https://www.php.net/manual/en/reserved.constants.php.
+
+### Magic constants
+Constants that change their value depending on where they're called from, e.g. `__DIR__`, `__FILE`.
 
 ## Associative arrays
 PHP-specific type of arrays that use named keys that you assign to them:
@@ -54,3 +58,66 @@ Same as JavaScript:
 
 ## Superglobals
 Predefined variables available in all scopes, such as `$_SERVER`.
+
+## Doc-blocks
+* `/** ... */` is a special syntax in PHP called a *doc-block*
+* Discoverable at runtime and used by different frameworks, e.g. Behat:
+  ```php
+    /**
+    * @Given there is a(n) :arg1, which costs £:arg2
+    */
+    public function thereIsAWhichCostsPs($arg1, $arg2)
+    {
+        throw new PendingException();
+    }
+  ```
+
+## Final keyword
+When used on class declaration, it prevents that class from being extended. Use decorators instead of inheritance:
+```php
+<?php
+final class Foo
+{
+    public method doFoo()
+    {
+        // do something useful and return a result
+    }
+}
+
+final class FooDecorator
+{
+    private $foo;
+   
+    public function __construct(Foo $foo)
+    {
+        $this->foo = $foo;
+    }
+   
+    public function doFoo()
+    {
+          $result = $this->foo->doFoo();
+          // ... customize result ...
+          return $result;
+    }
+}
+?>
+```
+
+## Countable
+In PHP, classes can implement the `Countable` interface and its `count` method:
+```php
+final class Basket implements Countable {
+    private array $products;
+    
+    ...
+
+    public function count(): int {
+        return count($this->products);
+    }
+}
+```
+
+Then `Basket` will be *countable*:
+```php
+PHPUnit_Framework_Assert::assertCount(intval($count), $this->basket);
+```

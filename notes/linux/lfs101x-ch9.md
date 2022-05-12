@@ -59,7 +59,7 @@
   * `ps axo pid,cpu,memory`: Specify which attributes to show, _BSD-style_ (options withoud dashes)
   * `pstree`: Show all running processes in the form of a tree
   * `top`: Show all running processes, updated every 2 secs
-    * Third line: How the CPU is divided btw...
+    * Third line: How the CPU is divided between...
       * us (users)
       * sy (kernel)
       * ni (lower priority jobs)
