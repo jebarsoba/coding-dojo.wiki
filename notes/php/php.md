@@ -51,6 +51,17 @@ PHP-specific type of arrays that use named keys that you assign to them:
 $age = array("Jorge" => 41, "Pau" => 42, "Male" => 4);
 ```
 
+JSON / Associative array utility functions:
+```php
+// Convert JSON into Associative array
+$json = file_get_contents('todo.json');
+$jsonArray = json_decode($json, true);
+$jsonArray[$todoName] = ['completed' => false];
+
+// Convert Associative array back into JSON
+file_put_contents('todo.json', json_encode($jsonArray, JSON_PRETTY_PRINT));
+```
+
 ## Equality operators
 Same as JavaScript:
 * `==` just checks the values, not the types
@@ -121,3 +132,10 @@ Then `Basket` will be *countable*:
 ```php
 PHPUnit_Framework_Assert::assertCount(intval($count), $this->basket);
 ```
+
+## VSCode / PhpStorm Ubuntu setup
+### PhpStorm
+* Use VSCode keymap
+* Override Ctrl+Shift+G (Git) to open Commit sidebar instead
+* Disable conflicting shortcuts from Ubuntu
+  * Emoji shortcut (Ctrl+Shift+E) conflicts with "Open project": https://askubuntu.com/a/1159087
