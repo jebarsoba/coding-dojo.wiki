@@ -139,3 +139,6 @@ PHPUnit_Framework_Assert::assertCount(intval($count), $this->basket);
 * Override Ctrl+Shift+G (Git) to open Commit sidebar instead
 * Disable conflicting shortcuts from Ubuntu
   * Emoji shortcut (Ctrl+Shift+E) conflicts with "Open project": https://askubuntu.com/a/1159087
+
+## Global namespace
+A `\` before a class name or a function will ensure this is called from the global namespace, even if there's sth with the same name in the current namespace.
