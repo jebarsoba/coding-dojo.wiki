@@ -2,11 +2,11 @@
 
 Skill | Resource | Status | Start | End
 --- | --- | --- | --- | ---
-Backend | [PHP Tutorial for Absolute Beginners - PHP Course 2021](https://www.youtube.com/watch?v=yXzWfZ4N4xU) | In progress | 2022-04-21 | 
-Backend | [LFW211: Node.js Application Development (Linux Foundation)](https://training.linuxfoundation.org/training/node-js-application-development-lfs211-jsnad-exam-bundle/) | In progress | 2021-12-30 | 
+Backend | [PHP Tutorial for Absolute Beginners - PHP Course 2021](https://www.youtube.com/watch?v=yXzWfZ4N4xU) | In progress | 2022-04-22
 Frontend | [Reactive Angular with NgRx (Frontend Masters)](https://frontendmasters.com/courses/angular-reactive/) | Suspended | 2020-04-18 | 2020-07-14
 Problem solving / Data structures and algorithms | Introduction to Data Structures & Algorithms in Java (Udemy) | Suspended | 2018-05-02 | 2019-05-29
 Programming languages | C# Advanced Topics: Prepare for Technical Interviews (Udemy) | Suspended | 2018-08-28 | 2018-11-20
+Backend | [LFW211: Node.js Application Development (Linux Foundation)](https://training.linuxfoundation.org/training/node-js-application-development-lfs211-jsnad-exam-bundle/) | Completed | 2021-12-30 | 2022-12-01
 Full stack | [TypeScript Fundamentals, v3](https://frontendmasters.com/courses/typescript-v3/) | Completed | 2021-11-23 | 2021-12-27
 DevOps | [LFS101x: Introduction to Linux, 7th edition (Linux Foundation)](https://www.edx.org/course/introduction-to-linux), *40-60 hours* | Completed | 2021-08-19 | 2021-11-18
 Frontend | [Angular Core (Frontend Masters)](https://frontendmasters.com/courses/angular-core/) | Completed | 2020-01-17 | 2020-04-11

@@ -8,6 +8,7 @@
   * `sudo umount /home`: Unmount device
   * `mount` or `df -Th` or `cat /proc/mounts`: Display info about mounted filesystems
     > `du -cha --max-depth=1 /var | grep -E "M|G" | sort -h`: __*Find out what is taking up the space*__
+* Fix "Read-only file system": `sudo mount -o remount,uid=1000,gid=1000,rw /dev/sdc1 /media/jorge/ELEMENTS` (more info at https://askubuntu.com/questions/333287/how-to-fix-external-hard-disk-read-only)
 
 ## NFS (Network Filesystem)
 * Server

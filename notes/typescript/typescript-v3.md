@@ -135,7 +135,7 @@
   thisWeek.toISOString();
   thisWeek.end.toISOString();
   ```
-*  **Type aliases**:
+* **Type aliases**:
   * Allow us to give more meaningful names to our types (*semantic*)
   * Define types in a single place
   * Use export/import
