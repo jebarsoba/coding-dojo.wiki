@@ -1,6 +1,6 @@
 # Must-Knows - PHP
 ## Intro
-* Create by Rasmus Lerdorf in 1994
+* Created by Rasmus Lerdorf in 1994
 * PHP is a recursive acronym that means "PHP Hypertext Preprocessor"
 * Interpreted
 
